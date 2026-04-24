@@ -1,0 +1,11 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="WS2812" CircId="WS2812-2" mainComp="false" Show_id="false" Show_Val="false" Pos="372,-24" rotation="0" hflip="1" vflip="1" label="WS2812-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="48" Cols="48" RstTime="50 _µs" T0H="400 _ns" T0L="850 _ns" T1H="850 _ns" T1H="400 _ns" />
+
+<item itemtype="Subcircuit" CircId="Mega-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-84,108" rotation="0" hflip="1" vflip="1" label="Mega-3" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega2560-63" Frequency="16 MHz" Program="../../Users/Leonardo Booz/AppData/Local/Temp/VisuinoBuild7228/Generated/build/arduino.avr.mega/Generated.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Mega-3-2" endpinid="WS2812-2-InPin" pointList="-76,244,-192,244,-192,-24,360,-24" />
+
+</circuit>

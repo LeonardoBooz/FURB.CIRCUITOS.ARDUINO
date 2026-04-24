@@ -1,0 +1,2132 @@
+{
+  "Config": {
+    "Build": {
+      "Board": "arduino:avr:mega:cpu=atmega2560"
+    }
+  },
+  "Units": [
+    {
+      "*": [
+        {
+          "Name": "Arduino",
+          "Instance": {
+            "Digital": {
+              "*": [
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.UltrasonicRanger1.PingOutputPin"
+                    }
+                  },
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.UltrasonicRanger1.EchoInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Display1.ChipSelectOutputPin"
+                    }
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Display1.ResetOutputPin"
+                    }
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Display1.DataCommandOutputPin"
+                    }
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                }
+              ]
+            },
+            "Modules": {
+              "*": [
+                {
+                  "+": "TArduinoEEPROMModule"
+                },
+                {
+                  "+": "TArduinoWatchdogTimerModule"
+                },
+                {
+                  "+": "TArduinoProcessor2560Module"
+                }
+              ]
+            },
+            "Serial": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.AnalogToInteger1.OutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBreakHardwareSerial0"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega1"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega2"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega3"
+                }
+              ]
+            },
+            "I2CChannels": {
+              "*": [
+                {
+                  "+": "TArduinoI2C"
+                }
+              ]
+            },
+            "SPIChannels": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Display1.ControlOutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSPI"
+                }
+              ]
+            },
+            "BoardType": "Arduino Mega 2560",
+            "+": "TArduinoBoard"
+          },
+          "X": 4624,
+          "Y": 256,
+          "Type": "Component"
+        },
+        {
+          "Name": "Display1",
+          "Instance": {
+            "ChipSelectOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item37.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 37 ].DigitalInputPin"
+                }
+              ]
+            },
+            "Elements": {
+              "*": [
+                {
+                  "Name": "Draw Ellipse1",
+                  "Width": 90,
+                  "X": 70,
+                  "Height": 90,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ToggleSwitch.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 0 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay2.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294901760,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse2",
+                  "Width": 100,
+                  "X": 70,
+                  "Height": 100,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ToggleSwitch1.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 1 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay3.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294919680,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse3",
+                  "Width": 110,
+                  "X": 70,
+                  "Height": 110,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ToggleSwitch2.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 2 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay4.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294870529,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse4",
+                  "Width": 120,
+                  "X": 70,
+                  "Height": 120,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ToggleSwitch5.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 3 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay7.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294967040,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse5",
+                  "Width": 130,
+                  "X": 70,
+                  "Height": 130,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ToggleSwitch3.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 4 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay5.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4289593135,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse6",
+                  "Width": 140,
+                  "X": 70,
+                  "Height": 140,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ToggleSwitch4.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 5 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay6.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4278222848,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                }
+              ]
+            },
+            "ResetOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item39.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 39 ].DigitalInputPin"
+                }
+              ]
+            },
+            "ControlOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.SPIChannels._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.SPIChannels.SPI.InputPin"
+                }
+              ]
+            },
+            "DataCommandOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item41.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 41 ].DigitalInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDisplayILI9341_SPI"
+          },
+          "X": 4192,
+          "Y": 2000,
+          "Type": "Component"
+        },
+        {
+          "Name": "UltrasonicRanger1",
+          "Instance": {
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.PulseGenerator2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.SubtractValue2.InputPin"
+                }
+              ]
+            },
+            "PingOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item2.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 2 ].DigitalInputPin"
+                }
+              ]
+            },
+            "EchoInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item3.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 3 ].OutputPin"
+              }
+            },
+            "+": "TArduinoUltrasonicRanger"
+          },
+          "X": 3792,
+          "Y": 496,
+          "Type": "Component"
+        },
+        {
+          "Name": "PulseGenerator2",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.UltrasonicRanger1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoPulseGenerator"
+          },
+          "X": 3536,
+          "Y": 496,
+          "Type": "Component"
+        },
+        {
+          "Name": "Sequence1",
+          "Instance": {
+            "Elements": {
+              "*": [
+                {
+                  "Name": "Period1",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period2",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period3",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period4",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period5",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period6",
+                  "+": "TArduinoSequenceClockElement"
+                }
+              ]
+            },
+            "Repeat": true,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start1.OutputPin"
+                }
+              ]
+            },
+            "+": "TArduinoSequence"
+          },
+          "X": 496,
+          "Y": 1760,
+          "Type": "Component"
+        },
+        {
+          "Name": "Start1",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoStart"
+          },
+          "X": 256,
+          "Y": 2112,
+          "Type": "Component"
+        },
+        {
+          "Name": "AudioGenerator1",
+          "Instance": {
+            "+": "TArduinoAudioSignalGenerator",
+            "Frequency": 500,
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.PulseGenerator1.OutputPin"
+                }
+              ]
+            },
+            "Format": {
+              "Channels": {
+                "*": [
+                  {
+                    "Name": "Audio Channel1",
+                    "+": "TArduinoAudioFormatChannel"
+                  }
+                ]
+              }
+            }
+          },
+          "X": 3408,
+          "Y": 2512,
+          "Type": "Component"
+        },
+        {
+          "Name": "PulseGenerator1",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.AudioGenerator1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoPulseGenerator"
+          },
+          "X": 3152,
+          "Y": 2528,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue1",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch.TrueInputPin"
+                }
+              ]
+            },
+            "Value": 255
+          },
+          "X": 2848,
+          "Y": 1952,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue2",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch1.TrueInputPin"
+                }
+              ]
+            },
+            "Value": 4227327
+          },
+          "X": 2848,
+          "Y": 2032,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue3",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch5.TrueInputPin"
+                }
+              ]
+            },
+            "Value": 65408
+          },
+          "X": 2848,
+          "Y": 2208,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue4",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch2.TrueInputPin"
+                }
+              ]
+            },
+            "Value": 65535
+          },
+          "X": 2848,
+          "Y": 2112,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue5",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch3.TrueInputPin"
+                }
+              ]
+            },
+            "Value": 65280
+          },
+          "X": 2848,
+          "Y": 2304,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue6",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch4.TrueInputPin"
+                }
+              ]
+            },
+            "Value": 32768
+          },
+          "X": 2848,
+          "Y": 2400,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue7",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource6.InputPin"
+                }
+              ]
+            },
+            "Value": 14342874
+          },
+          "X": 2400,
+          "Y": 1936,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource6",
+          "Instance": {
+            "+": "TArduinoColorMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ColorValue7.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.ToggleSwitch.FalseInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.ToggleSwitch1.FalseInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.ToggleSwitch2.FalseInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.ToggleSwitch5.FalseInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.ToggleSwitch3.FalseInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.ToggleSwitch4.FalseInputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 6
+            }
+          },
+          "X": 2592,
+          "Y": 1936,
+          "Type": "Component"
+        },
+        {
+          "Name": "Start2",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue2.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue4.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue3.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue5.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoStart"
+          },
+          "X": 2160,
+          "Y": 1952,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay1",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.AnalogToInteger1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3584,
+          "Y": 1696,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource1",
+          "Instance": {
+            "+": "TArduinoClockMultiSource",
+            "InputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.OutputPin"
+                }
+              ]
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Delay6.StartInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Delay5.StartInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Delay7.StartInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Delay4.StartInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Delay3.StartInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Delay2.StartInputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 6
+            }
+          },
+          "X": 3600,
+          "Y": 1776,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay2",
+          "Instance": {
+            "Interval": 600000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin5",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [5]"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item0.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3872,
+          "Y": 1984,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay3",
+          "Instance": {
+            "Interval": 500000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin4",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [4]"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item1.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse2.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3872,
+          "Y": 2048,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay4",
+          "Instance": {
+            "Interval": 400000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin3",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [3]"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item2.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse3.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3872,
+          "Y": 2112,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay5",
+          "Instance": {
+            "Interval": 200000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [1]"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item4.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse5.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3872,
+          "Y": 2240,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay6",
+          "Instance": {
+            "Interval": 100000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [0]"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item5.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3872,
+          "Y": 2304,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay7",
+          "Instance": {
+            "Interval": 300000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin2",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [2]"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item3.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse4.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3872,
+          "Y": 2176,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange3",
+          "Instance": {
+            "Range": {
+              "Min": 17,
+              "Max": 32
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin1",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [1]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins.Pin [1]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins.Pin [0]"
+                }
+              ]
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1328,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange4",
+          "Instance": {
+            "Range": {
+              "Min": 33,
+              "Max": 48
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin2",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [2]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins._Pin2",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins.Pin [2]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins.Pin [1]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins.Pin [0]"
+                }
+              ]
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange5",
+          "Instance": {
+            "Range": {
+              "Min": 0,
+              "Max": 16
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins.Pin [0]"
+                }
+              ]
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1280,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange1",
+          "Instance": {
+            "Range": {
+              "Min": 49,
+              "Max": 64
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin3",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [3]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins._Pin3",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins.Pin [3]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins._Pin2",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins.Pin [2]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins.Pin [1]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger4.InputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger4.InputPins.Pin [0]"
+                }
+              ]
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1424,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange2",
+          "Instance": {
+            "Range": {
+              "Min": 65,
+              "Max": 80
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin4",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [4]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins._Pin4",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins.Pin [4]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins._Pin3",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins.Pin [3]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins._Pin2",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins.Pin [2]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger4.InputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger4.InputPins.Pin [1]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger5.InputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger5.InputPins.Pin [0]"
+                }
+              ]
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1472,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange6",
+          "Instance": {
+            "Range": {
+              "Min": 81,
+              "Max": 98
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin5",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [5]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch4.SelectInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins._Pin5",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger1.InputPins.Pin [5]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins._Pin4",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger2.InputPins.Pin [4]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins._Pin3",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger3.InputPins.Pin [3]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger4.InputPins._Pin2",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger4.InputPins.Pin [2]"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMultiMerger5.InputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.DigitalMultiMerger5.InputPins.Pin [1]"
+                }
+              ]
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1520,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange7",
+          "Instance": {
+            "Range": {
+              "Min": 99,
+              "Max": 100
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin6",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [6]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge1.InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins._Pin5",
+                  "Name": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins.Pin [5]"
+                }
+              ]
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1568,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToggleSwitch",
+          "Instance": {
+            "FalseInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+              }
+            },
+            "TrueInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ColorValue1.OutputPin"
+              }
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DigitalMultiMerger1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._0.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse1.FillColorInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoColorToggleSwitch"
+          },
+          "X": 3264,
+          "Y": 1904,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToggleSwitch1",
+          "Instance": {
+            "FalseInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin1",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [1]"
+              }
+            },
+            "TrueInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ColorValue2.OutputPin"
+              }
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DigitalMultiMerger2.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._1.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse2.FillColorInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoColorToggleSwitch"
+          },
+          "X": 3264,
+          "Y": 1984,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToggleSwitch2",
+          "Instance": {
+            "FalseInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin2",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [2]"
+              }
+            },
+            "TrueInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ColorValue4.OutputPin"
+              }
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DigitalMultiMerger3.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._2.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse3.FillColorInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoColorToggleSwitch"
+          },
+          "X": 3264,
+          "Y": 2064,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToggleSwitch3",
+          "Instance": {
+            "FalseInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin4",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [4]"
+              }
+            },
+            "TrueInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ColorValue5.OutputPin"
+              }
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DigitalMultiMerger5.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._4.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse5.FillColorInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoColorToggleSwitch"
+          },
+          "X": 3264,
+          "Y": 2224,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToggleSwitch4",
+          "Instance": {
+            "FalseInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin5",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [5]"
+              }
+            },
+            "TrueInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ColorValue6.OutputPin"
+              }
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._5.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.FillColorInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoColorToggleSwitch"
+          },
+          "X": 3264,
+          "Y": 2304,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToggleSwitch5",
+          "Instance": {
+            "FalseInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin3",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [3]"
+              }
+            },
+            "TrueInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ColorValue3.OutputPin"
+              }
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DigitalMultiMerger4.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._3.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse4.FillColorInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoColorToggleSwitch"
+          },
+          "X": 3264,
+          "Y": 2144,
+          "Type": "Component"
+        },
+        {
+          "Name": "SubtractValue2",
+          "Instance": {
+            "+": "TArduinoSubtractValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.UltrasonicRanger1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DivideByValue1.InputPin"
+                }
+              ]
+            },
+            "Value": 2
+          },
+          "X": 1056,
+          "Y": 1264,
+          "Type": "Component"
+        },
+        {
+          "Name": "DivideByValue1",
+          "Instance": {
+            "+": "TArduinoDivideByValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.SubtractValue2.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiplyByValue1.InputPin"
+                }
+              ]
+            },
+            "Value": 499
+          },
+          "X": 1056,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiplyByValue1",
+          "Instance": {
+            "+": "TArduinoMultiplyByValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DivideByValue1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.AnalogToInteger1.InputPin"
+                }
+              ]
+            },
+            "Value": 100
+          },
+          "X": 1280,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "AnalogToInteger1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiplyByValue1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Serial._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Serial.Item[ 0 ] (9600).InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource2.InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoFloatToInteger"
+          },
+          "X": 1488,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource2",
+          "Instance": {
+            "+": "TArduinoIntegerMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.AnalogToInteger1.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange5.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange3.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange4.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange1.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange2.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange6.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange7.InputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 7
+            }
+          },
+          "X": 1680,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange7.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 1936,
+          "Y": 1712,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalMultiMerger1",
+          "Instance": {
+            "InputPins": {
+              "Pins": [
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange5.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange3.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange4.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange1.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange2.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+                  },
+                  "Type": "ptSink"
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 6
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge2.InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch.SelectInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins.Pin [0]"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalMultiMerger"
+          },
+          "X": 2592,
+          "Y": 1056,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalMultiMerger2",
+          "Instance": {
+            "InputPins": {
+              "Pins": [
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange3.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange4.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange1.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange2.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+                  },
+                  "Type": "ptSink"
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 5
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge3.InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch1.SelectInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins.Pin [1]"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalMultiMerger"
+          },
+          "X": 2592,
+          "Y": 1216,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalMultiMerger3",
+          "Instance": {
+            "InputPins": {
+              "Pins": [
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange4.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange1.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange2.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+                  },
+                  "Type": "ptSink"
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 4
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch2.SelectInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins._Pin2",
+                  "Name": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins.Pin [2]"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalMultiMerger"
+          },
+          "X": 2592,
+          "Y": 1360,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalMultiMerger4",
+          "Instance": {
+            "InputPins": {
+              "Pins": [
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange1.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange2.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+                  },
+                  "Type": "ptSink"
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 3
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch5.SelectInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins._Pin3",
+                  "Name": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins.Pin [3]"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalMultiMerger"
+          },
+          "X": 2592,
+          "Y": 1488,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalMultiMerger5",
+          "Instance": {
+            "InputPins": {
+              "Form": "__OpenWireRootUnit__",
+              "Pins": [
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange2.OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+                  },
+                  "Type": "ptSink"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ToggleSwitch3.SelectInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins._Pin4",
+                  "Name": "__OpenWireRootUnit__.DigitalMu6ltiMerger6.InputPins.Pin [4]"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalMultiMerger"
+          },
+          "X": 2592,
+          "Y": 1632,
+          "Type": "Component"
+        }
+      ],
+      "Name": "__OpenWireRootUnit__",
+      "Type": "Diagram"
+    }
+  ],
+  "Version": "2",
+  "Content": "OpenWire Diagram",
+  "Product": "Visuino Pro - Visual Arduino Programming"
+}

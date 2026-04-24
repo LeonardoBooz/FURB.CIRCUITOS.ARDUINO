@@ -1,0 +1,185 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="Uno-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-64,-68" rotation="0" hflip="1" vflip="1" label="Uno-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="../../Users/Leonardo Booz/AppData/Local/Temp/VisuinoBuild2012/Generated/build/arduino.avr.uno/Generated.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Subcircuit" CircId="74HC4067-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-148,-316" rotation="0" hflip="1" vflip="1" label="74HC4067-2" idLabPos="0.562598,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-3" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="304,-184" rotation="0" hflip="1" vflip="1" label="eixo X" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="0 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-4" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="396,-184" rotation="0" hflip="1" vflip="1" label="eixo Y" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="0 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Push" CircId="Push-6" mainComp="false" Show_id="true" Show_Val="false" Pos="292,-324" rotation="0" hflip="1" vflip="1" label="botao2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-7" mainComp="false" Show_id="true" Show_Val="false" Pos="408,-320" rotation="0" hflip="1" vflip="1" label="botao3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-8" mainComp="false" Show_id="true" Show_Val="false" Pos="240,-292" rotation="0" hflip="1" vflip="1" label="botao1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="KY023" CircId="KY023-16" mainComp="false" Show_id="false" Show_Val="false" Pos="344,-240" rotation="90" hflip="1" vflip="1" label="KY023-16" idLabPos="-34,20" labelrot="-90" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-20" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="656,-204" rotation="0" hflip="1" vflip="1" label="aelerom E" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="803 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-21" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="744,-204" rotation="0" hflip="1" vflip="1" label="aelerom D" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="181 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-22" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="888,-200" rotation="0" hflip="1" vflip="1" label="manete" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="803 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Push" CircId="Push-9" mainComp="false" Show_id="true" Show_Val="false" Pos="464,-288" rotation="0" hflip="1" vflip="1" label="botao4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-24" mainComp="false" Show_id="true" Show_Val="false" Pos="348,-308" rotation="0" hflip="1" vflip="1" label="gatilho" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-19" mainComp="false" Show_id="true" Show_Val="false" Pos="384,-480" rotation="0" hflip="1" vflip="1" label="botao alavanca" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-18" mainComp="false" Show_id="true" Show_Val="false" Pos="308,-484" rotation="0" hflip="1" vflip="1" label="botao traseiro" idLabPos="-28.4383,-30.9654" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Rail" CircId="Rail-25" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="728,-492" rotation="90" hflip="1" vflip="1" label="Rail-25" idLabPos="-5,-10" labelrot="-90" valLabPos="-17.1923,9.77043" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Rail" CircId="Rail-36" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="944,20" rotation="90" hflip="1" vflip="1" label="Rail-36" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-38" mainComp="false" Show_id="false" Show_Val="false" Pos="944,-8" rotation="0" hflip="1" vflip="1" label="Ground-38" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="SerialTerm" CircId="SerialTerm-43" mainComp="false" Show_id="false" Show_Val="false" Pos="-100,-104" rotation="0" hflip="1" vflip="1" label="SerialTerm-43" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
+
+<item itemtype="KY040" CircId="KY040-45" mainComp="false" Show_id="false" Show_Val="false" Pos="-116,-20" rotation="90" hflip="1" vflip="1" label="KY040-45" idLabPos="-34,20" labelrot="-90" valLabPos="-16,20" valLabRot="0" Steps="20" />
+
+<item itemtype="Node" CircId="Node-26" mainComp="false" Pos="640,-480" />
+
+<item itemtype="Node" CircId="Node-27" mainComp="false" Pos="656,-480" />
+
+<item itemtype="Node" CircId="Node-28" mainComp="false" Pos="668,-480" />
+
+<item itemtype="Node" CircId="Node-29" mainComp="false" Pos="440,-480" />
+
+<item itemtype="Node" CircId="Node-30" mainComp="false" Pos="484,-480" />
+
+<item itemtype="Node" CircId="Node-31" mainComp="false" Pos="496,-480" />
+
+<item itemtype="Node" CircId="Node-32" mainComp="false" Pos="508,-480" />
+
+<item itemtype="Node" CircId="Node-33" mainComp="false" Pos="516,-480" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="528,-480" />
+
+<item itemtype="Node" CircId="Node-37" mainComp="false" Pos="380,36" />
+
+<item itemtype="Node" CircId="Node-39" mainComp="false" Pos="416,-24" />
+
+<item itemtype="Node" CircId="Node-40" mainComp="false" Pos="680,-24" />
+
+<item itemtype="Node" CircId="Node-41" mainComp="false" Pos="768,-24" />
+
+<item itemtype="Node" CircId="Node-42" mainComp="false" Pos="908,-24" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="Potentiometer-3-PinM" endpinid="Uno-1-A5" pointList="304,-168,304,-96,128,-96,128,-52,88,-52" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="Potentiometer-4-PinM" endpinid="Uno-1-A4" pointList="396,-168,396,-88,160,-88,160,-44,88,-44" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Potentiometer-21-PinM" endpinid="Uno-1-A2" pointList="744,-188,744,-68,184,-68,184,-28,88,-28" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Uno-1-A1" endpinid="Potentiometer-22-PinM" pointList="88,-20,192,-20,192,-80,888,-80,888,-184" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="KY023-16-sw" endpinid="74HC4067-2-Y12" pointList="308,-236,64,-236,64,-212,-108,-212" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="KY023-16-vry" endpinid="74HC4067-2-Y11" pointList="308,-244,52,-244,52,-220,-108,-220" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="KY023-16-vrx" endpinid="74HC4067-2-Y10" pointList="308,-252,40,-252,40,-228,-108,-228" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Push-8-pinP0" endpinid="74HC4067-2-Y9" pointList="224,-292,32,-292,32,-236,-108,-236" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="Push-6-pinP0" endpinid="74HC4067-2-Y8" pointList="276,-324,212,-324,212,-300,20,-300,20,-244,-108,-244" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Push-24-pinP0" endpinid="74HC4067-2-Y7" pointList="332,-308,324,-308,324,-348,204,-348,204,-308,12,-308,12,-252,-108,-252" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Push-7-pinP0" endpinid="74HC4067-2-Y6" pointList="392,-320,384,-320,384,-356,196,-356,196,-316,4,-316,4,-260,-108,-260" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="74HC4067-2-Y4" endpinid="Push-18-pinP0" pointList="-108,-276,-12,-276,-12,-332,180,-332,180,-372,252,-372,252,-484,292,-484" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Push-19-pinP0" endpinid="74HC4067-2-Y3" pointList="368,-480,356,-480,356,-516,240,-516,240,-380,168,-380,168,-336,-20,-336,-20,-284,-108,-284" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Potentiometer-20-PinA" endpinid="Node-26-1" pointList="640,-204,636,-204,636,-480,640,-480" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Potentiometer-21-PinA" endpinid="Node-27-1" pointList="728,-204,724,-204,724,-252,660,-252,660,-480,656,-480" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Node-26-2" endpinid="Node-27-0" pointList="640,-480,656,-480" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Potentiometer-22-PinA" endpinid="Node-28-1" pointList="872,-200,812,-200,812,-272,668,-272,668,-480" />
+
+<item itemtype="Connector" uid="Connector-73" startpinid="Node-27-2" endpinid="Node-28-0" pointList="656,-480,668,-480" />
+
+<item itemtype="Connector" uid="Connector-74" startpinid="Node-28-2" endpinid="Rail-25-outnod" pointList="668,-480,728,-480,728,-476" />
+
+<item itemtype="Connector" uid="Connector-76" startpinid="Push-19-switch0pinN" endpinid="Node-29-0" pointList="400,-480,440,-480" />
+
+<item itemtype="Connector" uid="Connector-78" startpinid="Push-9-switch0pinN" endpinid="Node-30-1" pointList="480,-288,492,-288,492,-480,484,-480" />
+
+<item itemtype="Connector" uid="Connector-79" startpinid="Node-29-2" endpinid="Node-30-0" pointList="440,-480,484,-480" />
+
+<item itemtype="Connector" uid="Connector-81" startpinid="Push-7-switch0pinN" endpinid="Node-31-1" pointList="424,-320,440,-320,440,-264,500,-264,500,-480,496,-480" />
+
+<item itemtype="Connector" uid="Connector-82" startpinid="Node-30-2" endpinid="Node-31-0" pointList="484,-480,496,-480" />
+
+<item itemtype="Connector" uid="Connector-84" startpinid="Push-24-switch0pinN" endpinid="Node-32-1" pointList="364,-308,392,-308,392,-292,436,-292,436,-256,508,-256,508,-480" />
+
+<item itemtype="Connector" uid="Connector-85" startpinid="Node-31-2" endpinid="Node-32-0" pointList="496,-480,508,-480" />
+
+<item itemtype="Connector" uid="Connector-87" startpinid="Push-6-switch0pinN" endpinid="Node-33-1" pointList="308,-324,308,-284,428,-284,428,-248,516,-248,516,-480" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="Node-32-2" endpinid="Node-33-0" pointList="508,-480,516,-480" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="Push-8-switch0pinN" endpinid="Node-34-1" pointList="256,-292,304,-292,304,-276,424,-276,424,-240,524,-240,524,-480,528,-480" />
+
+<item itemtype="Connector" uid="Connector-91" startpinid="Node-33-2" endpinid="Node-34-0" pointList="516,-480,528,-480" />
+
+<item itemtype="Connector" uid="Connector-92" startpinid="Node-34-2" endpinid="Node-26-0" pointList="528,-480,640,-480" />
+
+<item itemtype="Connector" uid="Connector-75" startpinid="Push-18-switch0pinN" endpinid="Node-29-1" pointList="324,-484,344,-484,344,-448,472,-448,472,-480,440,-480" />
+
+<item itemtype="Connector" uid="Connector-98" startpinid="Potentiometer-4-PinA" endpinid="Node-37-1" pointList="380,-184,380,36" />
+
+<item itemtype="Connector" uid="Connector-99" startpinid="Potentiometer-3-PinA" endpinid="Node-37-0" pointList="288,-184,288,36,380,36" />
+
+<item itemtype="Connector" uid="Connector-100" startpinid="Node-37-2" endpinid="Rail-36-outnod" pointList="380,36,944,36" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Potentiometer-4-PinB" endpinid="Node-39-1" pointList="412,-184,412,-24,416,-24" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="Potentiometer-3-PinB" endpinid="Node-39-0" pointList="320,-184,320,-24,416,-24" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Potentiometer-20-PinB" endpinid="Node-40-1" pointList="672,-204,676,-204,676,-24,680,-24" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Node-39-2" endpinid="Node-40-0" pointList="416,-24,680,-24" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Potentiometer-21-PinB" endpinid="Node-41-1" pointList="760,-204,764,-204,764,-24,768,-24" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Node-40-2" endpinid="Node-41-0" pointList="680,-24,768,-24" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Potentiometer-22-PinB" endpinid="Node-42-1" pointList="904,-200,908,-200,908,-24" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Node-41-2" endpinid="Node-42-0" pointList="768,-24,908,-24" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Node-42-2" endpinid="Ground-38-Gnd" pointList="908,-24,944,-24" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="74HC4067-2-S3" endpinid="Uno-1-13" pointList="-156,-268,-172,-268,-172,60,-56,60" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="74HC4067-2-S2" endpinid="Uno-1-12" pointList="-156,-276,-180,-276,-180,52,-56,52" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="74HC4067-2-S1" endpinid="Uno-1-11" pointList="-156,-284,-188,-284,-188,44,-56,44" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="74HC4067-2-S0" endpinid="Uno-1-10" pointList="-156,-292,-196,-292,-196,36,-56,36" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="74HC4067-2-Z" endpinid="Uno-1-A0" pointList="-156,-308,-220,-308,-220,180,120,180,120,-12,88,-12" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="SerialTerm-43-pin1" endpinid="Uno-1-1" pointList="-124,-96,-124,-44,-56,-44" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Uno-1-0" endpinid="SerialTerm-43-pin0" pointList="-56,-52,-136,-52,-136,-112,-124,-112" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="Push-9-pinP0" endpinid="74HC4067-2-Y5" pointList="448,-288,448,-364,188,-364,188,-324,-4,-324,-4,-268,-108,-268" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="Potentiometer-20-PinM" endpinid="Uno-1-A3" pointList="656,-188,656,-52,172,-52,172,-36,88,-36" />
+
+<item itemtype="Connector" uid="Connector-144" startpinid="KY040-45-dt" endpinid="Uno-1-8" pointList="-152,-24,-160,-24,-160,20,-56,20" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="Uno-1-7" endpinid="KY040-45-sw" pointList="-56,4,-164,4,-164,-32,-152,-32" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="KY040-45-clk" endpinid="Uno-1-9" pointList="-152,-16,-152,28,-56,28" />
+
+</circuit>

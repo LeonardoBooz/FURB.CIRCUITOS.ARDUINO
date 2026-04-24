@@ -1,0 +1,798 @@
+{
+  "Config": {
+    "Build": {
+      "Board": "arduino:avr:mega:cpu=atmega2560"
+    }
+  },
+  "Units": [
+    {
+      "*": [
+        {
+          "Name": "Arduino",
+          "Instance": {
+            "Digital": {
+              "*": [
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Stepper1.OutputPins._Pin0",
+                      "Name": "__OpenWireRootUnit__.Stepper1.OutputPins.Pin [0]"
+                    }
+                  },
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Stepper1.OutputPins._Pin1",
+                      "Name": "__OpenWireRootUnit__.Stepper1.OutputPins.Pin [1]"
+                    }
+                  },
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Stepper1.OutputPins._Pin2",
+                      "Name": "__OpenWireRootUnit__.Stepper1.OutputPins.Pin [2]"
+                    }
+                  },
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Stepper1.OutputPins._Pin3",
+                      "Name": "__OpenWireRootUnit__.Stepper1.OutputPins.Pin [3]"
+                    }
+                  },
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Potentiometer1.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin0",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [0]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin1",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [1]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin2",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [2]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin3",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [3]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin4",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [4]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin5",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [5]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin6",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [6]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin7",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [7]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin8",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [8]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins._Pin9",
+                      "Name": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.BarsOutputPins.Pin [9]"
+                    }
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                }
+              ]
+            },
+            "Modules": {
+              "*": [
+                {
+                  "+": "TArduinoEEPROMModule"
+                },
+                {
+                  "+": "TArduinoWatchdogTimerModule"
+                },
+                {
+                  "+": "TArduinoProcessor2560Module"
+                }
+              ]
+            },
+            "Serial": {
+              "*": [
+                {
+                  "+": "TArduinoBreakHardwareSerial0"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega1"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega2"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega3"
+                }
+              ]
+            },
+            "I2CChannels": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.LiquidCrystalDisplay1.OutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoI2C"
+                }
+              ]
+            },
+            "SPIChannels": {
+              "*": [
+                {
+                  "+": "TArduinoSPI"
+                }
+              ]
+            },
+            "BoardType": "Arduino Mega 2560",
+            "+": "TArduinoBoard"
+          },
+          "X": 1312,
+          "Y": 256,
+          "Type": "Component"
+        },
+        {
+          "Name": "LiquidCrystalDisplay1",
+          "Instance": {
+            "Elements": {
+              "*": [
+                {
+                  "Name": "IntegerField1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.MultiSource3.OutputPins._Pin2",
+                        "Name": "__OpenWireRootUnit__.MultiSource3.OutputPins.Pin [2]"
+                      }
+                    ]
+                  },
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.MultiSource3.OutputPins._Pin0",
+                      "Name": "__OpenWireRootUnit__.MultiSource3.OutputPins.Pin [0]"
+                    }
+                  },
+                  "+": "TArduinoLiquidCrystalElementIntegerField"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.I2CChannels._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.I2CChannels.I2C.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoLiquidCrystalDisplay_JHD1214_I2C"
+          },
+          "X": 944,
+          "Y": 400,
+          "Type": "Component"
+        },
+        {
+          "Name": "LEDBarAnalogDisplay1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Potentiometer1.OutputPin"
+              }
+            },
+            "BarsOutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item60.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 60 ]\/AnalogIn[ 6 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item61.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 61 ]\/AnalogIn[ 7 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item62.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 62 ]\/AnalogIn[ 8 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item63.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 63 ]\/AnalogIn[ 9 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item64.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 64 ]\/AnalogIn[ 10 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item65.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 65 ]\/AnalogIn[ 11 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item66.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 66 ]\/AnalogIn[ 12 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item67.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 67 ]\/AnalogIn[ 13 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item68.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 68 ]\/AnalogIn[ 14 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item69.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 69 ]\/AnalogIn[ 15 ].DigitalInputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 10
+            },
+            "+": "TArduinoLEDBarAnalogDisplay"
+          },
+          "X": 992,
+          "Y": 2672,
+          "Type": "Component"
+        },
+        {
+          "Name": "Potentiometer1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item59.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 59 ]\/AnalogIn[ 5 ].OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.LEDBarAnalogDisplay1.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoPotentiometer"
+          },
+          "X": 1024,
+          "Y": 2928,
+          "Type": "Component"
+        },
+        {
+          "Name": "Stepper1",
+          "Instance": {
+            "StepInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin0",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [0]"
+                }
+              ]
+            },
+            "StepsPerSecond": 5,
+            "OutputPins": {
+              "Form": "__OpenWireRootUnit__",
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item4.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 4 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item5.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 5 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item6.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 6 ].DigitalInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Arduino.Digital._Item7.DigitalInputPin",
+                      "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 7 ].DigitalInputPin"
+                    }
+                  ]
+                }
+              ]
+            },
+            "@": [
+              {
+                "SourcePin": {
+                  "ID": "__OpenWireRootUnit__.TFlipFlop1.OutputPin"
+                },
+                "@": "Reversed",
+                "Component": "Stepper1",
+                "PinName": "Reversed",
+                "+": "TOWBooleanSinkPinBinding"
+              }
+            ],
+            "+": "TArduinoStepperMotor4Wire"
+          },
+          "X": 1104,
+          "Y": 800,
+          "Type": "Component"
+        },
+        {
+          "Name": "PulseGenerator2",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoPulseGenerator"
+          },
+          "X": 256,
+          "Y": 896,
+          "Type": "Component"
+        },
+        {
+          "Name": "Counter1",
+          "Instance": {
+            "InputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.OutputPins._Pin1",
+                  "Name": "__OpenWireRootUnit__.MultiSource1.OutputPins.Pin [1]"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource3.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoCounter"
+          },
+          "X": 672,
+          "Y": 832,
+          "Type": "Component"
+        },
+        {
+          "Name": "Compare1",
+          "Instance": {
+            "+": "TArduinoIntegerCompareValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource3.OutputPins._Pin1",
+                "Name": "__OpenWireRootUnit__.MultiSource3.OutputPins.Pin [1]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.TFlipFlop1.ClockInputPin"
+                }
+              ]
+            },
+            "Value": 10
+          },
+          "X": 640,
+          "Y": 1056,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource1",
+          "Instance": {
+            "+": "TArduinoClockMultiSource",
+            "InputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.PulseGenerator2.OutputPin"
+                }
+              ]
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Stepper1.StepInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Counter1.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource"
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 3
+            }
+          },
+          "X": 464,
+          "Y": 768,
+          "Type": "Component"
+        },
+        {
+          "Name": "TFlipFlop1",
+          "Instance": {
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Compare1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Stepper1.ReversedInputPin",
+                  "Name": "__OpenWireRootUnit__.Stepper1.Reversed"
+                }
+              ]
+            },
+            "+": "TArduinoTFlipFlop"
+          },
+          "X": 992,
+          "Y": 992,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource3",
+          "Instance": {
+            "+": "TArduinoIntegerMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Counter1.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.LiquidCrystalDisplay1.Elements._Item0.InputPin",
+                      "Name": "__OpenWireRootUnit__.LiquidCrystalDisplay1.Elements.IntegerField1.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Compare1.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.LiquidCrystalDisplay1.Elements._Item0.ClockInputPin",
+                      "Name": "__OpenWireRootUnit__.LiquidCrystalDisplay1.Elements.IntegerField1.ClockInputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 3
+            }
+          },
+          "X": 864,
+          "Y": 864,
+          "Type": "Component"
+        }
+      ],
+      "Name": "__OpenWireRootUnit__",
+      "Type": "Diagram"
+    }
+  ],
+  "Version": "2",
+  "Content": "OpenWire Diagram",
+  "Product": "Visuino Pro - Visual Arduino Programming"
+}

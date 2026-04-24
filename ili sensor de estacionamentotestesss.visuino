@@ -1,0 +1,2345 @@
+{
+  "Config": {
+    "Build": {
+      "Board": "arduino:avr:mega:cpu=atmega2560"
+    }
+  },
+  "Units": [
+    {
+      "*": [
+        {
+          "Name": "Arduino",
+          "Instance": {
+            "Digital": {
+              "*": [
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.UltrasonicRanger1.PingOutputPin"
+                    }
+                  },
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.UltrasonicRanger1.EchoInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Display1.ChipSelectOutputPin"
+                    }
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Display1.ResetOutputPin"
+                    }
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "DigitalInputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.Display1.DataCommandOutputPin"
+                    }
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                }
+              ]
+            },
+            "Modules": {
+              "*": [
+                {
+                  "+": "TArduinoEEPROMModule"
+                },
+                {
+                  "+": "TArduinoWatchdogTimerModule"
+                },
+                {
+                  "+": "TArduinoProcessor2560Module"
+                }
+              ]
+            },
+            "Serial": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.CompareRange5.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge2.OutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBreakHardwareSerial0"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega1"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega2"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega3"
+                }
+              ]
+            },
+            "I2CChannels": {
+              "*": [
+                {
+                  "+": "TArduinoI2C"
+                }
+              ]
+            },
+            "SPIChannels": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Display1.ControlOutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSPI"
+                }
+              ]
+            },
+            "BoardType": "Arduino Mega 2560",
+            "+": "TArduinoBoard"
+          },
+          "X": 4624,
+          "Y": 256,
+          "Type": "Component"
+        },
+        {
+          "Name": "Display1",
+          "Instance": {
+            "ChipSelectOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item37.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 37 ].DigitalInputPin"
+                }
+              ]
+            },
+            "Elements": {
+              "*": [
+                {
+                  "Name": "Draw Ellipse1",
+                  "Width": 90,
+                  "X": 70,
+                  "Height": 90,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue1.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 0 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay2.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294901760,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse2",
+                  "Width": 100,
+                  "X": 70,
+                  "Height": 100,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue2.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 1 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay3.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294919680,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse3",
+                  "Width": 110,
+                  "X": 70,
+                  "Height": 110,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue4.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 2 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay4.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294870529,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse4",
+                  "Width": 120,
+                  "X": 70,
+                  "Height": 120,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue3.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 3 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay7.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4294967040,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse5",
+                  "Width": 130,
+                  "X": 70,
+                  "Height": 130,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue5.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 4 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay5.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4289593135,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse6",
+                  "Width": 140,
+                  "X": 70,
+                  "Height": 140,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue6.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 5 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay6.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4278222848,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Ellipse6",
+                  "Width": 140,
+                  "X": 70,
+                  "Height": 140,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue7.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 6 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge1.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge2.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge3.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                      }
+                    ]
+                  },
+                  "FillColor": 4278222848,
+                  "Color": 4286611584,
+                  "Centered": true,
+                  "Y": 100,
+                  "+": "TArduinoColorGraphicsDrawEllipse"
+                },
+                {
+                  "Name": "Draw Bitmap1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.PulseGenerator1.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 47,
+                  "Bitmap": {
+                    "Height": 74,
+                    "Width": 45,
+                    "Data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH9\/fwx\/f38MCQkJgQ4PC\/8BAgD\/AAAA\/wAAAP8AAQD\/AAEA\/wABAP8AAQD\/AAEA\/wABAP8AAQD\/AAEA\/wABAP8AAQD\/AAEA\/wAAAP8AAAD\/AAEA\/wUGAv8HCAT\/BwgE\/zY5NksAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGCQZUDA0J\/wwNCf8CAwD\/BAMA\/wMCAP8DAgD\/DAsI\/wcHAv8AAQD\/AQIA\/wECAP8AAQD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAEA\/wQCAf8KBgT\/CgYE\/wQFA\/8CAwH\/AAEA\/wABAP8AAQD\/BgcF\/8bGxhsAAAAAAAAAAAAAAAAAAAAAAAAAAENDQxNDQ0MTBwgG\/wIBAP8AAAD\/CgcD\/woHA\/8jIiH\/\/ff0\/\/Hr6P\/x6+j\/8ern\/\/Tr6P8tLCj\/AQIA\/wECAP8AAQD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAEA\/\/r19P\/26On\/9ujp\/\/rr7P\/\/9vb\/n5ua\/wAAAP8AAAD\/BAQD\/wABAP8AAQD\/AAEA\/wUGBP\/\/\/\/8FAAAAAENDQxNDQ0MTBwgG\/wIBAP8AAAD\/CgcD\/woHA\/8jIiH\/\/ff0\/\/Hr6P\/x6+j\/8ern\/\/Tr6P8tLCj\/AQIA\/wECAP8AAQD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAEA\/\/r19P\/26On\/9ujp\/\/rr7P\/\/9vb\/n5ua\/wAAAP8AAAD\/BAQD\/wABAP8AAQD\/AAEA\/wUGBP\/\/\/\/8FCwsJ9AABAP8AAQD\/AQEA\/\/j08P\/y6uf\/8urn\/\/Lq5\/\/16uj\/9evo\/\/Pr6P\/z6+j\/9+zq\/wIDAf8FAgD\/AgIA\/wICAP8AAQD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP\/m4OD\/5uDg\/\/Xo6P\/26ur\/9urq\/\/bq6v\/26ur\/9urq\/\/vw8P99d3b\/fXd2\/wUDAf8DAAD\/AQIA\/wkIA\/8JCAP\/8Ozo\/\/Lr6P\/06+j\/9Ovo\/\/Tr6P\/26uj\/9evo\/1JPTf9ST03\/AQQA\/wECAP8DAgD\/AwIA\/wMCAP8AAQD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8CAgL\/AgIC\/wUEBP\/\/9fX\/9urq\/\/bq6v\/26ur\/9urq\/\/bq6v\/26ur\/9urq\/+jj4v8CAAD\/AQIA\/xwbGf8cGxn\/8evo\/\/Tr6P\/06+j\/\/\/f0\/\/\/39P8DAgD\/AgIA\/wABAP8AAQD\/AAEA\/wABAP8AAQD\/AAEA\/wABAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/BgYG\/6Wbm\/+lm5v\/9urq\/\/bq6v\/26ur\/9urq\/\/\/09P8FAwL\/AQIA\/xwbGf8cGxn\/8Ozp\/\/Ps6f+jnZr\/CQYD\/wkGA\/8EAgD\/AQEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wEAAP8BAAD\/My8v\/\/bq6v\/16ur\/9erq\/\/709P8HAwL\/AQIA\/xwbGf8cGxn\/8Ozp\/\/Ps6f+jnZr\/CQYD\/wkGA\/8EAgD\/AQEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wEAAP8BAAD\/My8v\/\/bq6v\/16ur\/9erq\/\/709P8HAwL\/AgMA\/wsJB\/8LCQf\/29rW\/xYUE\/8EAgD\/AAEA\/wABAP8DAQD\/AQEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wIAAP8CAAD\/AgAA\/xAKC\/\/n4eD\/5+Hg\/zs1Nf8GAQH\/AQIA\/wECAP8BAgD\/AAEA\/wEBAP8BAQD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8CAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQEB\/wEBAf8BAQH\/AAAA\/wAAAP8AAAD\/AQEB\/wAAAP8AAAD\/AQEB\/wEBAf8AAAD\/AQEB\/wEBAf8BAQH\/AwAA\/wIAAP8EAQH\/BAEB\/wIAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wQEBP8EBAT\/DQwM\/y4oKf++tbf\/\/fj5\/\/34+f\/37+\/\/8+vr\/\/Hq6v\/x6ur\/8erq\/\/Lq6v\/w6+r\/8ern\/\/Hq5\/\/16ef\/+Ozr\/\/\/z8f\/\/8\/H\/7uTk\/4uDg\/8KBQT\/CgUE\/wUDA\/8AAAD\/AQAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wQEBP8EBAT\/DQwM\/y4oKf++tbf\/\/fj5\/\/34+f\/37+\/\/8+vr\/\/Hq6v\/x6ur\/8erq\/\/Lq6v\/w6+r\/8ern\/\/Hq5\/\/16ef\/+Ozr\/\/\/z8f\/\/8\/H\/7uTk\/4uDg\/8KBQT\/CgUE\/wUDA\/8AAAD\/AQAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AQIA\/wECAP8BAgD\/AAEA\/wAAAP8AAAD\/CAgI\/wgICP9TUVH\/\/Pf4\/\/fp6\/\/36ev\/+Ofq\/\/jn6v\/45+r\/9enr\/\/Xp6\/\/26un\/9+ro\/\/fq6P\/36uj\/9+ro\/\/bq6P\/06+j\/9uro\/\/bq6P\/26uj\/9+ro\/\/fq6P\/36uj\/9+ro\/\/fq6P\/36uj\/9+ro\/\/fq6P\/47uz\/1M7O\/xINDf8SDQ3\/BQUF\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AQIA\/wIBAP8CAQD\/i4eG\/\/Tp6f\/26On\/9ujp\/\/bo6f\/26On\/9ujp\/\/bo6f\/26On\/9ujp\/\/bo6f\/26On\/9urq\/\/bq6v\/36en\/9+ro\/\/fq6P\/36uj\/9+ro\/\/bq6P\/06+j\/9uro\/\/bq6P\/26uj\/9+ro\/\/fq6P\/36uj\/9+ro\/\/fq6P\/36uj\/9+ro\/\/fq6P\/36+n\/9+vp\/\/fr6f\/36+n\/9+vp\/\/fr6f\/\/9fX\/\/\/X1\/xEODf8CAAD\/AQIA\/wMBAP8DAQD\/8+rr\/\/bp6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/\/49\/8DAQH\/AAEA\/wYFAv8GBQL\/8unq\/\/bq6v\/26un\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/+7l5P8BAAD\/AAEA\/wYFAv8GBQL\/8unq\/\/bq6v\/26un\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/+7l5P8BAAD\/AQIA\/wABAP8AAQD\/s62r\/\/bq6v\/26un\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26+v\/9uvr\/w4KCf8CAAD\/AgMA\/wECAP8BAgD\/BwYE\/\/fr6\/\/36+r\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/k29v\/5Nvb\/wQAAP8CAAD\/AgMA\/wMEAf8DBAH\/AQAA\/\/zz9P\/36+r\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P8MAwP\/DAMD\/wIAAP8DAQH\/AgMB\/x4eHf8eHh3\/BAMD\/3Fubf\/36+r\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/vu7P8AAAD\/AAAA\/+Ph4f8EAgL\/AgMB\/x4eHf8eHh3\/BAMD\/3Fubf\/36+r\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/vu7P8AAAD\/AAAA\/+Ph4f8EAgL\/AgEC\/x4eHv8eHh7\/9\/X1\/gUDBP\/26ur\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/15WVv8FBAT\/BQQE\/\/j29vUEAgL\/AAAA\/yAeHv8gHh7\/6eTl\/hAKC\/\/67u7\/9urq\/\/bq6v\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/47Or\/\/\/Xz\/\/\/18\/\/n29v\/t6ur\/3Vpaf91aWn\/PjMz\/z80NP8\/NDT\/UUZG\/1FGRv+ekpD\/0cXE\/\/728v\/+9vL\/+\/Lv\/\/Pq5\/\/06+j\/9Ovo\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/w0LC\/\/18PH\/9fDx\/\/r29tkEAgL\/AAAA\/yAeHv8gHh7\/8err\/+bd3\/85MzL\/9ezs\/\/Xs7P\/d0tL\/BQAA\/woHB\/8KBwf\/AQAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8DAAD\/AwAA\/wABAP8AAQD\/AAEA\/wABAP8AAAD\/AAAA\/wAAAP8GBQP\/Z2Be\/\/\/09f\/\/9PX\/8+zq\/w0ICf\/u6On\/7ujp\/\/\/3+P8HAgL\/AAAA\/yAeHv8gHh7\/8err\/+bd3\/85MzL\/9ezs\/\/Xs7P\/d0tL\/BQAA\/woHB\/8KBwf\/AQAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8DAAD\/AwAA\/wABAP8AAQD\/AAEA\/wABAP8AAAD\/AAAA\/wAAAP8GBQP\/Z2Be\/\/\/09f\/\/9PX\/8+zq\/w0ICf\/u6On\/7ujp\/\/\/3+P8HAgL\/AAAA\/yIdHv8iHR7\/8+rr\/\/Xq7P8BAAD\/AQAA\/wEAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/BwUF\/6agof\/z5+n\/8+fp\/\/\/3+P8HAgL\/AAAA\/yAeHv8gHh7\/8+rr\/\/Xp6\/8EAgL\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQAA\/\/ju8P\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/Tp6\/8FAwP\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/BwUF\/\/Hn6f\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/Xp6\/8OCgr\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/DgwM\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/Xp6\/8OCgr\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/DgwM\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/8xLC3\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/82MDH\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/82MDH\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/82MDH\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/82MDH\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/82MDH\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/8JAwT\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/BwUF\/\/Pp6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/fp6\/8FAQH\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/DAoK\/\/Lo6v\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/bp6\/8KBQb\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQAA\/\/ft7\/\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/bp6\/8KBQb\/AgAA\/wIAAP8CAAD\/AQAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQAA\/\/ft7\/\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/Xq7P8BAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/+7m5\/\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/\/\/29\/8CAAD\/AgAA\/wIAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/wgFBf\/26ev\/9unr\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/8err\/wsFBv+0r7D\/8enq\/\/Hp6v\/27u\/\/z8nK\/w4LC\/8OCwv\/BwID\/wUBAf8DAAD\/BAAA\/wQAAP8EAAD\/BAAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wEAAP8GAQL\/BgEC\/wUBAf+Ujo\/\/\/\/X3\/\/Hp6v\/x6er\/\/Pb3\/wMAAP\/+8vT\/\/vL0\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/+vLz\/wEAAP\/58vP\/9Ors\/\/Tq7P\/06uz\/9ers\/\/Xq7P\/16uz\/7+jp\/\/z09f\/g2dr\/d3Bx\/3dwcf8TDA3\/BwAB\/xMNDv8TDQ7\/EgwN\/xIMDf8SDA3\/EQsM\/xELDP8HAQL\/CwUG\/0Q+QP9EPkD\/mpWW\/\/z29\/\/27\/D\/9u\/w\/\/Pr7P\/06ev\/9unr\/\/Tp6\/\/06ev\/8Ojp\/wwHCP8+ODn\/Pjg5\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/+vLz\/wEAAP\/58vP\/9Ors\/\/Tq7P\/06uz\/9ers\/\/Xq7P\/16uz\/7+jp\/\/z09f\/g2dr\/d3Bx\/3dwcf8TDA3\/BwAB\/xMNDv8TDQ7\/EgwN\/xIMDf8SDA3\/EQsM\/xELDP8HAQL\/CwUG\/0Q+QP9EPkD\/mpWW\/\/z29\/\/27\/D\/9u\/w\/\/Pr7P\/06ev\/9unr\/\/Tp6\/\/06ev\/8Ojp\/wwHCP8+ODn\/Pjg5\/\/319v8HAgL\/AAAA\/yAeHv8gHh7\/CwgJ\/wYBAv\/16+v\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9Ovo\/\/Tr6P\/06+j\/9Ovo\/\/Tr6P\/06+j\/9Ovo\/\/Tr6P\/06+j\/9Ovo\/\/Tr6P\/06+j\/9Ovo\/\/Tr6P\/06+j\/9Ovo\/\/Tr6P\/06+j\/9Ovo\/\/Tr6P\/06+j\/9Ovo\/\/Tr6P\/26uj\/9uro\/\/bq6P\/26uj\/9Orq\/xsXF\/8GAgL\/BgIC\/\/\/\/\/\/8HAwP\/AQEB\/wICAv8CAgL\/AgAA\/0tFRv\/16+v\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9Orq\/\/rw8P8BAAD\/AQAA\/wYBAv8EAAD\/AAAA\/wEBAf8BAQH\/BQMD\/\/vz9P\/06ur\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9urq\/\/bq6v8KCAj\/CggI\/wUAAf8FAAH\/AAAA\/wEBAf8BAQH\/BwQE\/\/Pq6\/\/06ur\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9urq\/\/bq6v\/Nw8T\/zcPE\/wQAAP8FAAH\/AAAA\/wEBAf8BAQH\/BwQE\/\/Pq6\/\/06ur\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9urq\/\/bq6v\/Nw8T\/zcPE\/wQAAP8FAAH\/AAAA\/wEBAf8BAQH\/nJaX\/\/Lq6\/\/06ur\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9urq\/\/bq6v\/16+v\/9evr\/wsGB\/8FAAH\/AAAA\/w0LC\/8NCwv\/9Ors\/\/Tp6\/\/06ur\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/6ihoP8EAAD\/AAAA\/wcFBf8HBQX\/8+nr\/\/bp6\/\/26ur\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/719f8FAQL\/AAAA\/wMBAf8DAQH\/EQsM\/\/\/2+P\/16ev\/9urq\/\/bq6v\/26ur\/9urq\/\/bq6v\/26ur\/9urq\/\/bq6f\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/Xq6P\/16uj\/8+vo\/\/vz8P9mYWH\/ZmFh\/wQBAP8CAAD\/AAAA\/wMBAf8DAQH\/EQsM\/\/\/2+P\/16ev\/9urq\/\/bq6v\/26ur\/9urq\/\/bq6v\/26ur\/9urq\/\/bq6f\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/Xq6P\/16uj\/8+vo\/\/vz8P9mYWH\/ZmFh\/wQBAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wIAAP8GAQL\/kYeI\/5GHiP\/\/9ff\/9+vr\/\/bq6v\/26ur\/9urq\/\/bq6f\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/bq6P\/26uj\/9uro\/\/Lr6P\/y6+j\/BwYE\/wQBAP8CAQD\/AgEA\/wIAAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wEAAP8BAAD\/BgUF\/w8ODv9tbGv\/0c\/O\/9HPzv\/79\/b\/9+\/v\/\/Lq6v\/y6ur\/8enp\/\/Hp6f\/x6en\/8urq\/\/Lq6v\/07Oz\/+\/Pz\/\/fv7\/\/37+\/\/pJ2d\/yMbG\/8TDAz\/EwwM\/wYEBP8HAwL\/BAEA\/wIAAP8CAAD\/AAEA\/wABAP8AAQD\/AAEA\/wIAAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8DAQH\/BQAA\/wUAAP8FAAD\/BQAB\/wUAAf8FAAH\/BQAA\/wUAAP8FAAH\/BQAA\/wYAAf8GAAH\/BgAB\/wYAAf8GAAH\/BgAB\/wMBAf8CAAD\/AgAA\/wIAAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wIAAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8DAQH\/AwEB\/wMBAf8DAQH\/AwEB\/wMBAf8DAQH\/AwEB\/wMBAf8DAQH\/AwEB\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wMBAf8CAAD\/AgAA\/wIAAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wIAAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8DAQH\/AwEB\/wMBAf8DAQH\/AwEB\/wMBAf8DAQH\/AwEB\/wMBAf8DAQH\/AwEB\/wIAAP8CAAD\/AgAA\/wIAAP8CAAD\/AgAA\/wMBAf8CAAD\/AgAA\/wIAAP8CAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wIAAP8CAAD\/AAAA\/ykpKf8pKSn\/BgYG\/wEBAf8BAQH\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wEBAf8BAQH\/AQEB\/wEBAf8BAQH\/AQEB\/0A+Pv8HBQX\/AQEB\/wQEBP8EBAT\/7e3t\/0NCQv8MCQn\/AgAA\/wIAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AgAA\/wQBAf8EAQH\/EA0O\/wMAAP\/Qzs7\/0M7O\/+ro6P8AAAD\/BQUF\/wAAAP8AAAD\/BQUF\/3h3d\/\/\/9\/n\/9ers\/\/Xq7P\/y5+n\/+O3v\/\/\/\/\/\/\/\/\/\/\/\/CgYH\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/xwcHP\/08vL\/8Orr\/\/Pr7P\/z6+z\/\/\/X3\/9fNzv8TDA3\/EwwN\/wQAAP8FAQH\/AAAAAD0+PP09Pjz9CAgI\/wAAAP8BAAD\/AgAA\/wIAAP8LCQn\/BwID\/xINDf8SDQ3\/hoWF\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8NDQ3\/DQ0N\/1JSUv8ICAj\/DAwM\/wQCAv8EAgL\/AAAA\/wIAAP8CAAD\/AgAA\/wwJCf\/9\/f23AAAAAD0+PP09Pjz9CAgI\/wAAAP8BAAD\/AgAA\/wIAAP8LCQn\/BwID\/xINDf8SDQ3\/hoWF\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8NDQ3\/DQ0N\/1JSUv8ICAj\/DAwM\/wQCAv8EAgL\/AAAA\/wIAAP8CAAD\/AgAA\/wwJCf\/9\/f23AAAAAAAAAAAAAAAAAAAAAAAAAAD+\/v4knqCc\/p6gnP4cHRr\/AQIA\/wgKB\/8ICgf\/AwQB\/wABAP8AAQD\/AAEA\/wABAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AAAA\/wAAAP8AAAD\/AQEB\/wEBAf8BAQH\/AQEB\/wAAAP8BAQH\/AQEB\/wgICP8MDAz\/BwcH\/2ZmZv9mZmb\/\/Pz82\/\/\/\/xgAAAAAAAAAAAAAAAAAAAAA"
+                  },
+                  "Y": 65,
+                  "+": "TArduinoColorGraphicsElementDrawBitmap"
+                },
+                {
+                  "Size": 2,
+                  "InitialValue": "",
+                  "Name": "Text Field1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.PulseGenerator1.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 150,
+                  "Y": 300,
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.FormattedText1.OutputPin"
+                    }
+                  },
+                  "+": "TArduinoColorGraphicsElementTextFeld"
+                },
+                {
+                  "Name": "Draw Rectangle1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge1.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge2.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge3.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 200,
+                  "Height": 120,
+                  "Y": 200,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue7.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 9 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoColorGraphicsDrawRectangle"
+                },
+                {
+                  "Name": "Draw Rectangle2",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay1.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 200,
+                  "Y": 200,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue1.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 10 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoColorGraphicsDrawRectangle"
+                },
+                {
+                  "Name": "Draw Rectangle3",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay9.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 200,
+                  "Y": 220,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue2.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 11 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoColorGraphicsDrawRectangle"
+                },
+                {
+                  "Name": "Draw Rectangle4",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay10.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 200,
+                  "Y": 240,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue4.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 12 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoColorGraphicsDrawRectangle"
+                },
+                {
+                  "Name": "Draw Rectangle5",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay11.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 200,
+                  "Y": 260,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue3.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 13 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoColorGraphicsDrawRectangle"
+                },
+                {
+                  "Name": "Draw Rectangle6",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay12.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 200,
+                  "Y": 280,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue5.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 14 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoColorGraphicsDrawRectangle"
+                },
+                {
+                  "Name": "Draw Rectangle7",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Delay13.OutputPin"
+                      }
+                    ]
+                  },
+                  "X": 200,
+                  "Y": 300,
+                  "@": [
+                    {
+                      "SourcePin": {
+                        "ID": "__OpenWireRootUnit__.ColorValue6.OutputPin"
+                      },
+                      "@": "FillColor",
+                      "Component": "Display1",
+                      "PinName": "Elements.Item [ 15 ].FillColor",
+                      "+": "TOWAlphaColorSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoColorGraphicsDrawRectangle"
+                }
+              ]
+            },
+            "ResetOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item39.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 39 ].DigitalInputPin"
+                }
+              ]
+            },
+            "ControlOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.SPIChannels._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.SPIChannels.SPI.InputPin"
+                }
+              ]
+            },
+            "DataCommandOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item41.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 41 ].DigitalInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDisplayILI9341_SPI"
+          },
+          "X": 4192,
+          "Y": 2000,
+          "Type": "Component"
+        },
+        {
+          "Name": "UltrasonicRanger1",
+          "Instance": {
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.PulseGenerator2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.SubtractValue2.InputPin"
+                }
+              ]
+            },
+            "PingOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Digital._Item2.DigitalInputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 2 ].DigitalInputPin"
+                }
+              ]
+            },
+            "EchoInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item3.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 3 ].OutputPin"
+              }
+            },
+            "+": "TArduinoUltrasonicRanger"
+          },
+          "X": 3792,
+          "Y": 496,
+          "Type": "Component"
+        },
+        {
+          "Name": "PulseGenerator2",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.UltrasonicRanger1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoPulseGenerator"
+          },
+          "X": 3536,
+          "Y": 496,
+          "Type": "Component"
+        },
+        {
+          "Name": "Sequence1",
+          "Instance": {
+            "Elements": {
+              "*": [
+                {
+                  "Name": "Period1",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period2",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period3",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period4",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period5",
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Name": "Period6",
+                  "+": "TArduinoSequenceClockElement"
+                }
+              ]
+            },
+            "Repeat": true,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start1.OutputPin"
+                }
+              ]
+            },
+            "+": "TArduinoSequence"
+          },
+          "X": 496,
+          "Y": 1760,
+          "Type": "Component"
+        },
+        {
+          "Name": "Start1",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoStart"
+          },
+          "X": 256,
+          "Y": 2112,
+          "Type": "Component"
+        },
+        {
+          "Name": "PulseGenerator1",
+          "Instance": {
+            "Frequency": 10,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item7.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Bitmap1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item8.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Text Field1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoPulseGenerator"
+          },
+          "X": 3840,
+          "Y": 2336,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue1",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge2.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ClockGenerator1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._0.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse1.FillColorInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._10.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle2.FillColorInputPin"
+                }
+              ]
+            },
+            "Value": 255
+          },
+          "X": 2848,
+          "Y": 1952,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue2",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge3.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ClockGenerator1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._1.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse2.FillColorInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._11.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle3.FillColorInputPin"
+                }
+              ]
+            },
+            "Value": 4227327
+          },
+          "X": 2848,
+          "Y": 2032,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue3",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ClockGenerator1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._3.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse4.FillColorInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._13.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle5.FillColorInputPin"
+                }
+              ]
+            },
+            "Value": 65408
+          },
+          "X": 2848,
+          "Y": 2208,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue4",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ClockGenerator1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._2.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse3.FillColorInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._12.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle4.FillColorInputPin"
+                }
+              ]
+            },
+            "Value": 65535
+          },
+          "X": 2848,
+          "Y": 2112,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue5",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ClockGenerator1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._4.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse5.FillColorInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._14.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle6.FillColorInputPin"
+                }
+              ]
+            },
+            "Value": 65280
+          },
+          "X": 2848,
+          "Y": 2304,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue6",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ClockGenerator1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._5.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.FillColorInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._15.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle7.FillColorInputPin"
+                }
+              ]
+            },
+            "Value": 32768
+          },
+          "X": 2848,
+          "Y": 2400,
+          "Type": "Component"
+        },
+        {
+          "Name": "ColorValue7",
+          "Instance": {
+            "+": "TArduinoColorValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start2.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge1.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge2.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge3.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ClockGenerator1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._6.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.FillColorInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements.*._9.FillColorInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.FillColorInputPin"
+                }
+              ]
+            },
+            "Value": 14342874
+          },
+          "X": 2848,
+          "Y": 2480,
+          "Type": "Component"
+        },
+        {
+          "Name": "Start2",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoStart"
+          },
+          "X": 2208,
+          "Y": 2480,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay2",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge2.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.CompareRange5.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item0.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3856,
+          "Y": 1888,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay3",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge3.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item1.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse2.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3856,
+          "Y": 1952,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay4",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item2.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse3.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3856,
+          "Y": 2016,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay5",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item4.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse5.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3856,
+          "Y": 2144,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay6",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item5.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3856,
+          "Y": 2208,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay7",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item3.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse4.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3856,
+          "Y": 2080,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange3",
+          "Instance": {
+            "IncludeLimits": true,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge3.InputPin"
+                }
+              ]
+            },
+            "Range": {
+              "Min": 17,
+              "Max": 32
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin1",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [1]"
+              }
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1328,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange4",
+          "Instance": {
+            "IncludeLimits": true,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.InputPin"
+                }
+              ]
+            },
+            "Range": {
+              "Min": 33,
+              "Max": 48
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin2",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [2]"
+              }
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange5",
+          "Instance": {
+            "IncludeLimits": true,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge2.InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Serial._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Serial.Item[ 0 ] (9600).InputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay2.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                }
+              ]
+            },
+            "Range": {
+              "Min": 0,
+              "Max": 16
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [0]"
+              }
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1280,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange1",
+          "Instance": {
+            "IncludeLimits": true,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.InputPin"
+                }
+              ]
+            },
+            "Range": {
+              "Min": 49,
+              "Max": 64
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin3",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [3]"
+              }
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1424,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange2",
+          "Instance": {
+            "IncludeLimits": true,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.InputPin"
+                }
+              ]
+            },
+            "Range": {
+              "Min": 65,
+              "Max": 80
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin4",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [4]"
+              }
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1472,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange6",
+          "Instance": {
+            "IncludeLimits": true,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Delay6.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay13.StartInputPin"
+                }
+              ]
+            },
+            "Range": {
+              "Min": 81,
+              "Max": 96
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin5",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [5]"
+              }
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1520,
+          "Type": "Component"
+        },
+        {
+          "Name": "CompareRange7",
+          "Instance": {
+            "IncludeLimits": true,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge1.InputPin"
+                }
+              ]
+            },
+            "Range": {
+              "Min": 97,
+              "Max": 100
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin6",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [6]"
+              }
+            },
+            "+": "TArduinoIntegerCompareRange"
+          },
+          "X": 1888,
+          "Y": 1568,
+          "Type": "Component"
+        },
+        {
+          "Name": "SubtractValue2",
+          "Instance": {
+            "+": "TArduinoSubtractValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.UltrasonicRanger1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DivideByValue1.InputPin"
+                }
+              ]
+            },
+            "Value": 2
+          },
+          "X": 1056,
+          "Y": 1264,
+          "Type": "Component"
+        },
+        {
+          "Name": "DivideByValue1",
+          "Instance": {
+            "+": "TArduinoDivideByValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.SubtractValue2.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiplyByValue1.InputPin"
+                }
+              ]
+            },
+            "Value": 499
+          },
+          "X": 1056,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiplyByValue1",
+          "Instance": {
+            "+": "TArduinoMultiplyByValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DivideByValue1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.AnalogToInteger1.InputPin"
+                }
+              ]
+            },
+            "Value": 100
+          },
+          "X": 1280,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "AnalogToInteger1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiplyByValue1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource2.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoFloatToInteger"
+          },
+          "X": 1488,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource2",
+          "Instance": {
+            "+": "TArduinoIntegerMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.AnalogToInteger1.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange5.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange3.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange4.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange1.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange2.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange6.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.CompareRange7.InputPin"
+                    },
+                    {
+                      "ID": "__OpenWireRootUnit__.DivideByValue2.InputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 7
+            }
+          },
+          "X": 1680,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange7.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 1936,
+          "Y": 1712,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge2",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange5.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay2.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Serial._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Serial.Item[ 0 ] (9600).InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 2096,
+          "Y": 1280,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge3",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange3.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue2.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay3.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay9.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 2096,
+          "Y": 1328,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge4",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange4.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue4.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay4.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay9.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay10.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 2096,
+          "Y": 1376,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge5",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue3.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay7.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay9.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay10.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay11.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 2096,
+          "Y": 1424,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge6",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CompareRange2.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue5.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay5.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay9.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay10.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay11.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay12.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 2096,
+          "Y": 1472,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge7",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Ellipse6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay9.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay10.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay11.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay12.StartInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 2096,
+          "Y": 1520,
+          "Type": "Component"
+        },
+        {
+          "Name": "DivideByValue2",
+          "Instance": {
+            "+": "TArduinoIntegerDivideByValue",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin6",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [6]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.FormattedText1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.FormattedText1.Elements._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.FormattedText1.Elements.IntegerElement1.InputPin"
+                }
+              ]
+            },
+            "Value": 10
+          },
+          "X": 3440,
+          "Y": 2432,
+          "Type": "Component"
+        },
+        {
+          "Name": "FormattedText1",
+          "Instance": {
+            "Text": "%0m",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DivideByValue2.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item8.InputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Text Field1.InputPin"
+                }
+              ]
+            },
+            "Elements": {
+              "*": [
+                {
+                  "Name": "IntegerElement1",
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.DivideByValue2.OutputPin"
+                    }
+                  },
+                  "+": "TArduinoFormattedTextElementInteger"
+                }
+              ]
+            },
+            "+": "TArduinoFormattedText"
+          },
+          "X": 3680,
+          "Y": 2400,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay1",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge2.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge3.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.CompareRange5.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item10.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle2.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3968,
+          "Y": 2496,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay9",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge3.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item11.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle3.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3968,
+          "Y": 2560,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay10",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge4.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item12.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle4.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3968,
+          "Y": 2624,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay11",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item13.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle5.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3968,
+          "Y": 2688,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay12",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item14.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle6.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3968,
+          "Y": 2752,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay13",
+          "Instance": {
+            "Interval": 10000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.CompareRange6.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Display1.Elements._Item15.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.Display1.Elements.Draw Rectangle7.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 3968,
+          "Y": 2816,
+          "Type": "Component"
+        },
+        {
+          "Name": "ClockGenerator1",
+          "Instance": {
+            "Frequency": 10,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue2.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue4.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue3.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue5.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue6.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.ColorValue7.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoClockGenerator"
+          },
+          "X": 2128,
+          "Y": 2240,
+          "Type": "Component"
+        }
+      ],
+      "Name": "__OpenWireRootUnit__",
+      "Type": "Diagram"
+    }
+  ],
+  "Version": "2",
+  "Content": "OpenWire Diagram",
+  "Product": "Visuino Pro - Visual Arduino Programming"
+}

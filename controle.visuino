@@ -1,0 +1,934 @@
+{
+  "Config": {
+    "Build": {
+      "Board": "arduino:avr:uno"
+    }
+  },
+  "Units": [
+    {
+      "*": [
+        {
+          "Name": "Arduino",
+          "Instance": {
+            "Digital": {
+              "*": [
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalInterruptChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.RotaryEncoderSensor1.BInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.RotaryEncoderSensor1.AInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button1.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DigitalMux1.InputPins._Pin0",
+                        "Name": "__OpenWireRootUnit__.DigitalMux1.InputPins.Pin [0]"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DigitalMux1.InputPins._Pin1",
+                        "Name": "__OpenWireRootUnit__.DigitalMux1.InputPins.Pin [1]"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBasicDigitalPWMSPI0Channel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DigitalMux1.InputPins._Pin2",
+                        "Name": "__OpenWireRootUnit__.DigitalMux1.InputPins.Pin [2]"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DigitalMux1.InputPins._Pin3",
+                        "Name": "__OpenWireRootUnit__.DigitalMux1.InputPins.Pin [3]"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.AnalogToUnsigned1.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Kalman5.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Kalman4.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Kalman2.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Kalman3.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalI2C0Channel"
+                },
+                {
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Kalman1.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCombinedAnalogDigitalI2C0Channel"
+                }
+              ]
+            },
+            "Modules": {
+              "*": [
+                {
+                  "+": "TArduinoEEPROMModule"
+                },
+                {
+                  "+": "TArduinoWatchdogTimerModule"
+                },
+                {
+                  "+": "TArduinoProcessor328Module"
+                }
+              ]
+            },
+            "Serial": {
+              "*": [
+                {
+                  "+": "TArduinoBreakHardwareSerial0"
+                }
+              ]
+            },
+            "I2CChannels": {
+              "*": [
+                {
+                  "+": "TArduinoI2C"
+                }
+              ]
+            },
+            "SPIChannels": {
+              "*": [
+                {
+                  "+": "TArduinoSPI"
+                }
+              ]
+            },
+            "BoardType": "Arduino Uno R3",
+            "+": "TArduinoBoard"
+          },
+          "X": 256,
+          "Y": 256,
+          "Type": "Component"
+        },
+        {
+          "Name": "CustomCode1",
+          "Instance": {
+            "OnInit": "\r\n\/\/ Define os pinos de controle do Multiplexador\r\n#define SIG_PIN A0  \/\/ Pino de sinal conectado ao Arduino\r\n#define S0 2        \/\/ Pinos de controle do MUX\r\n#define S1 3\r\n#define S2 4\r\n#define S3 5\r\n\r\n\/\/ Criando objeto do Multiplexador\r\nCD74HC4067 mux(S0, S1, S2, S3);\r\npinMode(SIG_PIN, INPUT);",
+            "Inputs": {
+              "*": [
+                {
+                  "Name": "Z",
+                  "+": "TArduinoCustomCodeInputAnalogElement"
+                },
+                {
+                  "Name": "S0",
+                  "+": "TArduinoCustomCodeInputDigitalElement"
+                },
+                {
+                  "Name": "S1",
+                  "+": "TArduinoCustomCodeInputDigitalElement"
+                },
+                {
+                  "Name": "S2",
+                  "+": "TArduinoCustomCodeInputDigitalElement"
+                },
+                {
+                  "Name": "S3",
+                  "+": "TArduinoCustomCodeInputDigitalElement"
+                },
+                {
+                  "Name": "E",
+                  "+": "TArduinoCustomCodeInputAnalogElement"
+                }
+              ]
+            },
+            "Members": "lerMultiplexador();",
+            "Includes": "#include <CD74HC4067.h>",
+            "GlobalImplementations": "void lerMultiplexador() {\r\n    for (int i = 0; i < 16; i++) { \/\/ Percorre os 16 canais\r\n        mux.channel(i);  \/\/ Seleciona o canal do MUX\r\n        int leitura = analogRead(SIG_PIN); \/\/ L\u00EA o valor do canal selecionado\r\n        Serial.print(\"Canal \");\r\n        Serial.print(i);\r\n        Serial.print(\": \");\r\n        Serial.println(leitura);\r\n    }\r\n}",
+            "Outputs": {
+              "*": [
+                {
+                  "Name": "Digital1",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button11.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital2",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button10.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital3",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button9.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital4",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button8.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital5",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button7.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital6",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button6.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital7",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button5.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital8",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button4.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital9",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button3.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital10",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Button2.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital11",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DigitalToAnalog2.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital12",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DigitalToAnalog1.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital13",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Joystick1.Channels._Item2.InputPin",
+                        "Name": "__OpenWireRootUnit__.Joystick1.Channels.Button.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital14",
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital15",
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                },
+                {
+                  "Name": "Digital16",
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                }
+              ]
+            },
+            "+": "TArduinoCustomCode"
+          },
+          "X": 2272,
+          "Y": 800,
+          "Type": "Component"
+        },
+        {
+          "Name": "Kalman1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item19.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital(I2C-SCL)[ 19 ]\/AnalogIn[ 5 ].OutputPin"
+              }
+            },
+            "+": "TArduinoKalmanAnalog"
+          },
+          "X": 672,
+          "Y": 1184,
+          "Type": "Component"
+        },
+        {
+          "Name": "Kalman3",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item18.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital(I2C-SDA)[ 18 ]\/AnalogIn[ 4 ].OutputPin"
+              }
+            },
+            "+": "TArduinoKalmanAnalog"
+          },
+          "X": 672,
+          "Y": 1120,
+          "Type": "Component"
+        },
+        {
+          "Name": "Kalman2",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item17.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 17 ]\/AnalogIn[ 3 ].OutputPin"
+              }
+            },
+            "+": "TArduinoKalmanAnalog"
+          },
+          "X": 672,
+          "Y": 1056,
+          "Type": "Component"
+        },
+        {
+          "Name": "Kalman4",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item16.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 16 ]\/AnalogIn[ 2 ].OutputPin"
+              }
+            },
+            "+": "TArduinoKalmanAnalog"
+          },
+          "X": 672,
+          "Y": 992,
+          "Type": "Component"
+        },
+        {
+          "Name": "Kalman5",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item15.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 15 ]\/AnalogIn[ 1 ].OutputPin"
+              }
+            },
+            "+": "TArduinoKalmanAnalog"
+          },
+          "X": 672,
+          "Y": 928,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource1",
+          "Instance": {
+            "+": "TArduinoIntegerMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.RotaryEncoderSensor1.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Count": 3
+            }
+          },
+          "X": 1072,
+          "Y": 640,
+          "Type": "Component"
+        },
+        {
+          "Name": "RotaryEncoderSensor1",
+          "Instance": {
+            "Min": {
+              "Value": 0
+            },
+            "Max": {
+              "Value": 20
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource1.InputPin"
+                }
+              ]
+            },
+            "BInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item7.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 7 ].OutputPin"
+              }
+            },
+            "AInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item8.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 8 ].OutputPin"
+              }
+            },
+            "+": "TArduinoRotaryEncoderSensor"
+          },
+          "X": 816,
+          "Y": 576,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item9.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 9 ].OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 912,
+          "Y": 720,
+          "Type": "Component"
+        },
+        {
+          "Name": "Joystick1",
+          "Instance": {
+            "Channels": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.DigitalToAnalog2.OutputPin"
+                    }
+                  },
+                  "+": "TArduinoJoystickChannelX"
+                },
+                {
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.DigitalToAnalog1.OutputPin"
+                    }
+                  },
+                  "+": "TArduinoJoystickChannelY"
+                },
+                {
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item12.OutputPin",
+                      "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital13.OutputPin"
+                    }
+                  },
+                  "+": "TArduinoJoystickButtonChannel"
+                }
+              ]
+            },
+            "+": "TArduinoJoystick"
+          },
+          "X": 2784,
+          "Y": 1120,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalToAnalog1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item11.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital12.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Joystick1.Channels._Item1.InputPin",
+                  "Name": "__OpenWireRootUnit__.Joystick1.Channels.Axis Y.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalToFloat"
+          },
+          "X": 2592,
+          "Y": 1168,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalToAnalog2",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item10.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital11.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Joystick1.Channels._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Joystick1.Channels.Axis X.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalToFloat"
+          },
+          "X": 2592,
+          "Y": 1120,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button2",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item9.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital10.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 1072,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button3",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item8.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital9.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 1024,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button4",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item7.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital8.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 976,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button5",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item6.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital7.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 928,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button6",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item5.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital6.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 880,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button7",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item4.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital5.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 832,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button8",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item3.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital4.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 784,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button9",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item2.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital3.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 736,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button10",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item1.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital2.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 688,
+          "Type": "Component"
+        },
+        {
+          "Name": "Button11",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CustomCode1.Outputs._Item0.OutputPin",
+                "Name": "__OpenWireRootUnit__.CustomCode1.Outputs.Digital1.OutputPin"
+              }
+            },
+            "+": "TArduinoButton"
+          },
+          "X": 2592,
+          "Y": 640,
+          "Type": "Component"
+        },
+        {
+          "Name": "DigitalMux1",
+          "Instance": {
+            "InputPins": {
+              "Pins": [
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.Arduino.Digital._Item10.OutputPin",
+                    "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 10 ].OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.Arduino.Digital._Item11.OutputPin",
+                    "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital(SPI-MOSI)[ 11 ].OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.Arduino.Digital._Item12.OutputPin",
+                    "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital(SPI-MISO)[ 12 ].OutputPin"
+                  },
+                  "Type": "ptSink"
+                },
+                {
+                  "SourcePin": {
+                    "ID": "__OpenWireRootUnit__.Arduino.Digital._Item13.OutputPin",
+                    "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital(LED)(SPI-SCK)[ 13 ].OutputPin"
+                  },
+                  "Type": "ptSink"
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 4
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Demux1.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDigitalMux"
+          },
+          "X": 1168,
+          "Y": 768,
+          "Type": "Component"
+        },
+        {
+          "Name": "AnalogToUnsigned1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Digital._Item14.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Digital.Digital[ 14 ]\/AnalogIn[ 0 ].OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource2.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoFloatToUnsigned"
+          },
+          "X": 976,
+          "Y": 912,
+          "Type": "Component"
+        },
+        {
+          "Name": "Demux1",
+          "Instance": {
+            "+": "TArduinoDigitalDemux",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.DigitalMux1.OutputPin"
+              }
+            },
+            "SelectInputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource2.OutputPins._Pin1",
+                "Name": "__OpenWireRootUnit__.MultiSource2.OutputPins.Pin [1]"
+              }
+            },
+            "OutputPins": {
+              "Count": 16
+            }
+          },
+          "X": 1360,
+          "Y": 768,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource2",
+          "Instance": {
+            "+": "TArduinoIntegerMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.AnalogToUnsigned1.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DigitalMux1.SelectInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.Demux1.SelectInputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 2
+            }
+          },
+          "X": 1200,
+          "Y": 928,
+          "Type": "Component"
+        }
+      ],
+      "Name": "__OpenWireRootUnit__",
+      "Type": "Diagram"
+    }
+  ],
+  "Version": "2",
+  "Content": "OpenWire Diagram",
+  "Product": "Visuino Pro - Visual Arduino Programming"
+}

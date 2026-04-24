@@ -1,0 +1,1630 @@
+{
+  "Config": {
+    "Build": {
+      "Board": "arduino:avr:mega:cpu=atmega2560"
+    }
+  },
+  "Units": [
+    {
+      "*": [
+        {
+          "Name": "Arduino",
+          "Instance": {
+            "Digital": {
+              "*": [
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial3Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial2Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial1InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalI2C0InterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                }
+              ]
+            },
+            "Modules": {
+              "*": [
+                {
+                  "+": "TArduinoEEPROMModule"
+                },
+                {
+                  "+": "TArduinoWatchdogTimerModule"
+                },
+                {
+                  "+": "TArduinoProcessor2560Module"
+                }
+              ]
+            },
+            "Serial": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.HTTPClient1.Requests._Item0.Response.StatusCodeOutputPin",
+                        "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.Response.StatusCodeOutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBreakHardwareSerial0"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega1"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega2"
+                },
+                {
+                  "+": "TArduinoBreakHardwareSerialMega3"
+                }
+              ]
+            },
+            "I2CChannels": {
+              "*": [
+                {
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DisplayOLED1.OutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoI2C"
+                }
+              ]
+            },
+            "SPIChannels": {
+              "*": [
+                {
+                  "+": "TArduinoSPI"
+                }
+              ]
+            },
+            "BoardType": "Arduino Mega 2560",
+            "Shields": {
+              "*": [
+                {
+                  "Sockets": {
+                    "*": [
+                      {
+                        "Name": "TCP Client1",
+                        "InputPin": {
+                          "SourcePins": [
+                            {
+                              "ID": "__OpenWireRootUnit__.HTTPClient1.OutputPin"
+                            }
+                          ]
+                        },
+                        "Host": "api.openweathermap.org",
+                        "+": "TArduinoEthernetTCPClientSocket"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoEthernetShieldV2"
+                }
+              ]
+            },
+            "+": "TArduinoBoard"
+          },
+          "X": 3632,
+          "Y": 256,
+          "Type": "Component"
+        },
+        {
+          "Name": "DisplayOLED1",
+          "Instance": {
+            "Elements": {
+              "*": [
+                {
+                  "InitialValue": "Iniciando...",
+                  "Name": "Text Field2",
+                  "+": "TArduinoMonochromeGraphicsElementTextFeld"
+                },
+                {
+                  "Name": "Text Field1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.MultiSource4.OutputPins._Pin2",
+                        "Name": "__OpenWireRootUnit__.MultiSource4.OutputPins.Pin [2]"
+                      }
+                    ]
+                  },
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.MultiSource4.OutputPins._Pin1",
+                      "Name": "__OpenWireRootUnit__.MultiSource4.OutputPins.Pin [1]"
+                    }
+                  },
+                  "+": "TArduinoMonochromeGraphicsElementTextFeld"
+                },
+                {
+                  "Name": "Text Field3",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin1",
+                        "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [1]"
+                      }
+                    ]
+                  },
+                  "Y": 10,
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                      "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+                    }
+                  },
+                  "+": "TArduinoMonochromeGraphicsElementTextFeld"
+                },
+                {
+                  "Name": "Text Field4",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.MultiSource3.OutputPins._Pin1",
+                        "Name": "__OpenWireRootUnit__.MultiSource3.OutputPins.Pin [1]"
+                      }
+                    ]
+                  },
+                  "Y": 20,
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.MultiSource3.OutputPins._Pin0",
+                      "Name": "__OpenWireRootUnit__.MultiSource3.OutputPins.Pin [0]"
+                    }
+                  },
+                  "+": "TArduinoMonochromeGraphicsElementTextFeld"
+                },
+                {
+                  "+": "TArduinoMonochromeGraphicsElementDrawBitmap",
+                  "Name": "Draw Bitmap1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge1.OutputPin"
+                      }
+                    ]
+                  },
+                  "Bitmap": {
+                    "Height": 100,
+                    "Width": 100,
+                    "Data": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqr\/\/\/\/qqqqqqqqqqqqqqgCqqqqqqqqqqqqqv\/\/\/\/\/+qqqqqqqqqqqqqAKqqqqqqqqqqqqv\/\/\/\/\/\/\/qqqqqqqqqqqqoAqqqqqqqqqqqqv\/\/\/\/\/\/\/\/6qqqqqqqqqqqgCqqqqqqqqqqqr\/\/\/\/\/\/\/\/\/6qqqqqqqqqqqAKqqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqqoAqqqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqqgCqqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqqAKqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqoAqqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqgCqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqAKqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqoAqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqgCqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqAKqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqoAqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqgCqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqAKqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqoAqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqgCqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqAKqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqoAqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqgCqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqAKqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqoAqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqgCqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqAKqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqoAqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqgCqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqAKqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqoAqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqgCqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqAKqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqoAqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqgCqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqAKqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqoAqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqgCqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqqAKqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqoAqqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqqgCqqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqqAKqqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqqoAqqqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/qqqqqqqqqqqgCqqqqqqqqqqqq\/\/\/\/\/\/\/\/\/qqqqqqqqqqqqAKqqqqqqqqqqqqv\/\/\/\/\/\/\/6qqqqqqqqqqqoAqqqqqqqqqqqqqr\/\/\/\/\/\/6qqqqqqqqqqqqgCqqqqqqqqqqqqqq\/\/\/\/\/qqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqr+qqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgA="
+                  }
+                },
+                {
+                  "+": "TArduinoMonochromeGraphicsElementDrawBitmap",
+                  "Name": "Draw Bitmap2",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge9.OutputPin"
+                      }
+                    ]
+                  },
+                  "Bitmap": {
+                    "Height": 100,
+                    "Width": 100,
+                    "Data": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqr\/+qqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqv\/\/\/qqqqqqqqqqqqqqqqgCqqqqqqqqqqqqr\/\/\/\/6qqqqqqqqqqqqqqqAKqqqqqqqqqqqr\/\/\/\/\/6qqqqqqqqqqqqqqoAqqqqqqqqqqqq\/\/\/\/\/\/6qqqqqqqqqqqqqqgCqqqqqqqqqqqr\/\/\/\/\/\/6qqqqqqqqqqqqqqAKqqqqqqqqqqq\/\/\/\/\/\/\/qqqqqqqqqqqqqqoAqqqqqqqqqqqv\/\/\/\/\/\/\/qqqqqqqqqqqqqqgCqqqqqqqqqqq\/\/\/\/\/\/\/+qqqqqqqqqqqqqqAKqqqqqqqqqqr\/\/\/\/\/\/\/+qqqqqqqqqqqqqoAqqqqqqqqqqq\/\/\/\/\/\/\/\/6\/\/qqqqqqqqqqqgCqqqqqqqqqqr\/\/\/\/\/\/\/\/v\/\/qqqqqqqqqqqAKqqqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqqoAqqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqqgCqqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqqAKqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqoAqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqgCqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqqAKqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqoAqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqgCqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqAKqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqoAqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqgCqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqAKqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqoAqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqgCqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqAKqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqoAqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqgCqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqAKqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqoAqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqgCqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqAKqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqoAqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqgCqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqAKqqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgA="
+                  }
+                },
+                {
+                  "+": "TArduinoMonochromeGraphicsElementDrawBitmap",
+                  "Name": "Draw Bitmap6",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge5.OutputPin"
+                      }
+                    ]
+                  },
+                  "Bitmap": {
+                    "Height": 100,
+                    "Width": 100,
+                    "Data": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqq+qqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqv\/\/+qqqqqqqqqqoAqqqqqqqqqqqqqqqqqqv\/\/\/\/qqqqqqqqqqgCqqqqqqqqqqqqqqqqqr\/\/\/\/\/6qqqqqqqqqAKqqqqqqqqqqqqqqqqr\/\/\/\/\/\/6qqqqqqqqoAqqqqqqqqqqqqqv\/\/qv\/\/\/\/\/\/6qqqqqqqqgCqqqqqqqqqqqqv\/\/\/6\/\/\/\/\/\/\/qqqqqqqqqAKqqqqqqqqqqqr\/\/\/\/+\/\/\/\/\/\/\/qqqqqqqqoAqqqqqqqqqqqq\/\/\/\/\/+\/\/\/\/\/\/+qqqqqqqqgCqqqqqqqqqqqv\/\/\/\/\/7\/\/\/\/\/\/+qqqqqqqqAKqqqqqqqqqqq\/\/\/\/\/\/7\/\/\/\/\/\/6qqqqqqqoAqqqqqqqqqqqr\/\/\/\/\/\/uq\/\/\/\/\/qqqqqqqqgCqqqqqqqqqqq\/\/\/\/\/\/+\/\/v\/\/\/\/qqqqqqqqAKqqqqqqqqqqr\/\/\/\/\/\/\/\/\/v\/\/\/+qqqqqqqoAqqqqqqqqqqqv\/\/\/\/\/\/\/\/\/v\/\/\/6qqqqqqqgCqqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/v\/\/\/qqqqqqqqAKqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/+\/\/\/6qqqqqqqoAqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqgCqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqAKqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/+q\/\/6qqqqqqqoAqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/+v+qqqqqqqqgCqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/+v6qqqqqqqqAKqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/uqqqqqqqqoAqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqgCqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqAKqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqoAqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqgCqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqAKqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqoAqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqgCqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqAKqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqoAqqqqqqqqqv\/\/\/7\/\/\/\/\/\/\/\/\/6qqqqqqqqqgCqqqqqqqqqv\/\/+r\/\/\/\/\/\/\/\/+qqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgA="
+                  }
+                },
+                {
+                  "+": "TArduinoMonochromeGraphicsElementDrawBitmap",
+                  "Name": "Draw Bitmap7",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge8.OutputPin"
+                      }
+                    ]
+                  },
+                  "Bitmap": {
+                    "Height": 100,
+                    "Width": 100,
+                    "Data": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqq+qqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqv\/\/+qqqqqqqqqqoAqqqqqqqqqqqqqqqqqqv\/\/\/\/qqqqqqqqqqgCqqqqqqqqqqqqqqqqqr\/\/\/\/\/6qqqqqqqqqAKqqqqqqqqqqqqqqqqr\/\/\/\/\/\/6qqqqqqqqoAqqqqqqqqqqqqqv\/\/qv\/\/\/\/\/\/6qqqqqqqqgCqqqqqqqqqqqqv\/\/\/6\/\/\/\/\/\/\/qqqqqqqqqAKqqqqqqqqqqqr\/\/\/\/+\/\/\/\/\/\/\/qqqqqqqqoAqqqqqqqqqqqq\/\/\/\/\/+\/\/\/\/\/\/+qqqqqqqqgCqqqqqqqqqqqv\/\/\/\/\/7\/\/\/\/\/\/+qqqqqqqqAKqqqqqqqqqqq\/\/\/\/\/\/7\/\/\/\/\/\/6qqqqqqqoAqqqqqqqqqqqr\/\/\/\/\/\/uq\/\/\/\/\/qqqqqqqqgCqqqqqqqqqqq\/\/\/\/\/\/+\/\/v\/\/\/\/qqqqqqqqAKqqqqqqqqqqr\/\/\/\/\/\/\/\/\/v\/\/\/+qqqqqqqoAqqqqqqqqqqqv\/\/\/\/\/\/\/\/\/v\/\/\/6qqqqqqqgCqqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/v\/\/\/qqqqqqqqAKqqqqqqqqqq\/\/\/\/\/\/\/\/\/\/+\/\/\/6qqqqqqqoAqqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqgCqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqAKqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/+q\/\/6qqqqqqqoAqqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/+v+qqqqqqqqgCqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/+v6qqqqqqqqAKqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/uqqqqqqqqoAqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqgCqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqAKqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqoAqqqqqqqq\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqgCqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/+qqqqqqqqqAKqqqqqqqr\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqoAqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqgCqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/6qqqqqqqqqAKqqqqqqqqv\/\/\/\/\/\/\/\/\/\/\/\/\/\/qqqqqqqqqoAqqqqqqqqqv\/\/\/7\/\/\/\/\/\/\/\/\/6qqqqqqqqqgCqqqqqqqqqv\/\/+r\/\/\/\/\/\/\/\/+qqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgA="
+                  }
+                },
+                {
+                  "+": "TArduinoMonochromeGraphicsElementDrawBitmap",
+                  "Name": "Draw Bitmap8",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge6.OutputPin"
+                      }
+                    ]
+                  },
+                  "Bitmap": {
+                    "Height": 48,
+                    "Width": 48,
+                    "Data": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqvqqqqqqqqqqqqqqq\/\/\/\/qqqqqqqqqqqq\/\/\/\/6qqqqqqqqqqr\/\/\/\/6qqqqqqqqqr\/\/\/\/\/\/\/+qqqqqqr\/\/\/\/\/\/\/\/6qqqqqqr\/\/6qq\/\/\/qqqqqqr\/\/\/qqqv\/\/qqqqqqv\/\/\/qqqqr\/6qqqqqr\/\/6qqqqq\/\/qqqqqqr\/qqu6qq\/\/6qqqqqr\/qqqqqqv\/qqqqqqr+qqqrqqr\/qqqqqqv+qqqqqqv\/6qqqqq\/+qqqqqq\/\/6qqqqv\/+qqquqv\/\/6qqqq\/\/+qqqqv\/\/\/qqqqqv\/6qqq6\/\/\/qqqqqqr\/qqqrq\/6qqqqqqqv\/qqqqq\/+qqqqqqv\/\/6uqqr\/+qqqqqq\/\/\/\/qqq\/\/6qqqqqqv\/\/\/qqu\/+qqqqqqqqqqv6qr\/6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq"
+                  }
+                },
+                {
+                  "+": "TArduinoMonochromeGraphicsElementDrawBitmap",
+                  "Name": "Draw Bitmap9",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.DetectEdge7.OutputPin"
+                      }
+                    ]
+                  },
+                  "Bitmap": {
+                    "Height": 48,
+                    "Width": 48,
+                    "Data": "qqqqqqqqqqqqqqqqqqqqqqq\/6qqqqqqqqqqqqq\/\/\/+qqqqqqqqqqqv\/\/\/\/qqqqqqqqqqqv\/\/\/\/qqqqqqqqqqqv\/\/\/\/6qqqqqqqqqqv\/\/\/\/\/qqqqqqqqqqr\/\/\/\/\/6qqqqqqqqqr\/\/\/\/\/+qqqqqqqqqr\/+q\/\/\/+qqqqqqqqq\/+qv\/\/+qqqqqqqqq\/\/qr\/\/\/qqqqqqqqq\/\/qqr\/\/6qqqqqqqq\/\/qqqv\/6qqqqqqqr\/\/qqqv\/+qqqqqqqr\/\/qqqv\/\/qqqqqqq\/\/\/qqqv\/+qqqqqqr\/\/+qqqr\/+qqqqqq\/\/\/+qqqr\/+qqqqqv\/\/+qqqqq\/+qqqqr\/\/\/+qqqqq\/+qqqq\/\/\/\/qqqqqq\/+qqqr\/\/\/+qqqqqq\/\/qqqr\/\/\/6qqqqqq\/\/qqqr\/\/\/qqqqqqq\/\/qqqr\/\/6qqqquqq\/\/qqqv\/\/qqqqqqqq\/\/qqqv\/+qqqqqqqq\/\/qqq\/\/+qqqqquqq\/\/qqq\/\/6qqqqquqq\/\/qqr\/\/6qqqqqqqq\/\/qqr\/\/qqqqqqqqq\/\/qqr\/+qq6qqqqqr\/+qqr\/+qqqqqqqqr\/+qqr\/\/qqqqqqqqr\/+qqr\/\/qqqqqqqqr\/+qqr\/\/qqqqqqqqr\/+qqr\/\/6qqqqqqqr\/6qqq\/\/6uqqqqqqr\/6qqqr\/+qqqqqqqr\/6qqqr\/\/qqqqqqqv\/6qqqq\/\/qqqqqrqv\/6qqqqr+qqqqqqq\/\/6qqqqqqqqqqqqq\/\/qqqqqqqqqqqqqq\/\/qqqqqqqqqqqqqquqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq"
+                  }
+                },
+                {
+                  "Name": "Fill Screen1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.MultiSource4.OutputPins._Pin0",
+                        "Name": "__OpenWireRootUnit__.MultiSource4.OutputPins.Pin [0]"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoMonochromeGraphicsElementFillScreen"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.I2CChannels._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.I2CChannels.I2C.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDisplaySSD1306I2C"
+          },
+          "X": 3392,
+          "Y": 2608,
+          "Type": "Component"
+        },
+        {
+          "Name": "HTTPClient1",
+          "Instance": {
+            "Requests": {
+              "*": [
+                {
+                  "URL": "",
+                  "Name": "GET1",
+                  "ClockInputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Start1.OutputPin"
+                      },
+                      {
+                        "ID": "__OpenWireRootUnit__.Sequence1.IntervalOutputPin"
+                      }
+                    ]
+                  },
+                  "Timeout": 1000,
+                  "Response": {
+                    "ContentOutputPin": {
+                      "SinkPins": [
+                        {
+                          "ID": "__OpenWireRootUnit__.CharToText1.InputPin"
+                        }
+                      ]
+                    },
+                    "StatusCodeOutputPin": {
+                      "SinkPins": [
+                        {
+                          "ID": "__OpenWireRootUnit__.Arduino.Serial._Item0.InputPin",
+                          "Name": "__OpenWireRootUnit__.Arduino.Serial.Item[ 0 ] (9600).InputPin"
+                        }
+                      ]
+                    }
+                  },
+                  "@": [
+                    {
+                      "@": "URL",
+                      "Component": "HTTPClient1",
+                      "SourcePins": [
+                        {
+                          "ID": "__OpenWireRootUnit__.TextValue2.OutputPin"
+                        },
+                        {
+                          "ID": "__OpenWireRootUnit__.TextValue1.OutputPin"
+                        },
+                        {
+                          "ID": "__OpenWireRootUnit__.TextValue3.OutputPin"
+                        },
+                        {
+                          "ID": "__OpenWireRootUnit__.TextValue4.OutputPin"
+                        }
+                      ],
+                      "PinName": "Requests.Item [ 0 ].URL",
+                      "+": "TOWStringMultiSinkPinBinding"
+                    }
+                  ],
+                  "+": "TArduinoNetworkProtocolsHTTPClientRequestGET"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Arduino.Shields._Item0.Sockets._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.Arduino.Shields.Ethernet Shield.Sockets.TCP Client1 [api.openweathermap.org:80].InputPin"
+                }
+              ]
+            },
+            "Host": "api.openweathermap.org",
+            "+": "TArduinoNetworkProtocolsHTTPClient"
+          },
+          "X": 1104,
+          "Y": 3072,
+          "Type": "Component"
+        },
+        {
+          "Name": "SplitJSON1",
+          "Instance": {
+            "Elements": {
+              "*": [
+                {
+                  "Name": "base",
+                  "+": "TArduinoSplitJSONTextElement"
+                },
+                {
+                  "Name": "name",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.MultiSource4.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSplitJSONTextElement"
+                },
+                {
+                  "Elements": {
+                    "*": [
+                      {
+                        "Name": "sunset",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      },
+                      {
+                        "Name": "sunrise",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      },
+                      {
+                        "Name": "id",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      },
+                      {
+                        "Name": "type",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      },
+                      {
+                        "Name": "country",
+                        "+": "TArduinoSplitJSONTextElement"
+                      }
+                    ]
+                  },
+                  "Name": "sys",
+                  "+": "TArduinoSplitJSONObjectElement"
+                },
+                {
+                  "Elements": {
+                    "*": [
+                      {
+                        "Elements": {
+                          "*": [
+                            {
+                              "Name": "icon",
+                              "+": "TArduinoSplitJSONTextElement"
+                            },
+                            {
+                              "Name": "id",
+                              "+": "TArduinoSplitJSONIntegerElement"
+                            },
+                            {
+                              "Name": "description",
+                              "+": "TArduinoSplitJSONTextElement"
+                            },
+                            {
+                              "Name": "main",
+                              "OutputPin": {
+                                "SinkPins": [
+                                  {
+                                    "ID": "__OpenWireRootUnit__.MultiSource6.InputPin"
+                                  }
+                                ]
+                              },
+                              "+": "TArduinoSplitJSONTextElement"
+                            }
+                          ]
+                        },
+                        "+": "TArduinoSplitJSONObjectArrayElement"
+                      }
+                    ]
+                  },
+                  "Name": "weather",
+                  "+": "TArduinoSplitJSONArrayElement"
+                },
+                {
+                  "Elements": {
+                    "*": [
+                      {
+                        "Name": "temp",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      },
+                      {
+                        "Name": "temp_max",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      },
+                      {
+                        "Name": "sea_level",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      },
+                      {
+                        "Name": "grnd_level",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      },
+                      {
+                        "Name": "feels_like",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      },
+                      {
+                        "Name": "pressure",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      },
+                      {
+                        "Name": "temp_min",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      },
+                      {
+                        "Name": "humidity",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      }
+                    ]
+                  },
+                  "Name": "main",
+                  "+": "TArduinoSplitJSONObjectElement"
+                },
+                {
+                  "Elements": {
+                    "*": [
+                      {
+                        "Name": "all",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      }
+                    ]
+                  },
+                  "Name": "clouds",
+                  "+": "TArduinoSplitJSONObjectElement"
+                },
+                {
+                  "Elements": {
+                    "*": [
+                      {
+                        "Name": "lon",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      },
+                      {
+                        "Name": "lat",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      }
+                    ]
+                  },
+                  "Name": "coord",
+                  "+": "TArduinoSplitJSONObjectElement"
+                },
+                {
+                  "Name": "dt",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.UnixEpochToDateTime1.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSplitJSONIntegerElement"
+                },
+                {
+                  "Name": "id",
+                  "+": "TArduinoSplitJSONIntegerElement"
+                },
+                {
+                  "Name": "visibility",
+                  "+": "TArduinoSplitJSONIntegerElement"
+                },
+                {
+                  "Name": "cod",
+                  "+": "TArduinoSplitJSONIntegerElement"
+                },
+                {
+                  "Name": "timezone",
+                  "+": "TArduinoSplitJSONIntegerElement"
+                },
+                {
+                  "Elements": {
+                    "*": [
+                      {
+                        "Name": "gust",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      },
+                      {
+                        "Name": "speed",
+                        "+": "TArduinoSplitJSONAnalogElement"
+                      },
+                      {
+                        "Name": "deg",
+                        "+": "TArduinoSplitJSONIntegerElement"
+                      }
+                    ]
+                  },
+                  "Name": "wind",
+                  "+": "TArduinoSplitJSONObjectElement"
+                }
+              ]
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.CharToText1.OutputPin"
+              }
+            },
+            "+": "TArduinoSplitJSON"
+          },
+          "X": 1808,
+          "Y": 2272,
+          "Type": "Component"
+        },
+        {
+          "Name": "CharToText1",
+          "Instance": {
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.SplitJSON1.InputPin"
+                }
+              ]
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.HTTPClient1.Requests._Item0.Response.ContentOutputPin",
+                "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.Response.ContentOutputPin"
+              }
+            },
+            "MaxLength": 1024,
+            "+": "TArduinoCharToText"
+          },
+          "X": 1392,
+          "Y": 3104,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource4",
+          "Instance": {
+            "+": "TArduinoTextMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.SplitJSON1.Elements._Item1.OutputPin",
+                "Name": "__OpenWireRootUnit__.SplitJSON1.Elements.name.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item10.ClockInputPin",
+                      "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Fill Screen1.ClockInputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item1.InputPin",
+                      "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Text Field1.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item1.ClockInputPin",
+                      "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Text Field1.ClockInputPin"
+                    }
+                  ]
+                }
+              ],
+              "Form": "__OpenWireRootUnit__",
+              "Count": 3
+            }
+          },
+          "X": 2992,
+          "Y": 2608,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource6",
+          "Instance": {
+            "+": "TArduinoTextMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.SplitJSON1.Elements._Item3.Elements._Item0.Elements._Item3.OutputPin",
+                "Name": "__OpenWireRootUnit__.SplitJSON1.Elements.weather.Elements.Object.Elements.main.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Form": "__OpenWireRootUnit__",
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item2.InputPin",
+                      "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Text Field3.InputPin"
+                    },
+                    {
+                      "ID": "__OpenWireRootUnit__.ContainsText7.InputPin"
+                    },
+                    {
+                      "ID": "__OpenWireRootUnit__.ContainsText8.InputPin"
+                    },
+                    {
+                      "ID": "__OpenWireRootUnit__.ContainsText9.InputPin"
+                    },
+                    {
+                      "ID": "__OpenWireRootUnit__.ToLowerCase1.InputPin"
+                    },
+                    {
+                      "ID": "__OpenWireRootUnit__.ToLowerCase2.InputPin"
+                    },
+                    {
+                      "ID": "__OpenWireRootUnit__.ToLowerCase3.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item2.ClockInputPin",
+                      "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Text Field3.ClockInputPin"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "X": 2992,
+          "Y": 2704,
+          "Type": "Component"
+        },
+        {
+          "Name": "UnixEpochToDateTime1",
+          "Instance": {
+            "MilliSeconds": false,
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.SplitJSON1.Elements._Item7.OutputPin",
+                "Name": "__OpenWireRootUnit__.SplitJSON1.Elements.dt.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.FormattedText1.Elements._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.FormattedText1.Elements.TextElement.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoUnixEpochToDateTime"
+          },
+          "X": 2048,
+          "Y": 3136,
+          "Type": "Component"
+        },
+        {
+          "Name": "FormattedText1",
+          "Instance": {
+            "Elements": {
+              "*": [
+                {
+                  "FillCharacter": 0,
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.UnixEpochToDateTime1.OutputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoFormattedTextElementText"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.SubText1.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoFormattedText"
+          },
+          "X": 2320,
+          "Y": 3232,
+          "Type": "Component"
+        },
+        {
+          "Name": "MultiSource3",
+          "Instance": {
+            "+": "TArduinoTextMultiSource",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.SubText1.OutputPin"
+              }
+            },
+            "OutputPins": {
+              "Form": "__OpenWireRootUnit__",
+              "Pins": [
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item3.InputPin",
+                      "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Text Field4.InputPin"
+                    }
+                  ]
+                },
+                {
+                  "Type": "ptSource",
+                  "SinkPins": [
+                    {
+                      "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item3.ClockInputPin",
+                      "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Text Field4.ClockInputPin"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "X": 2992,
+          "Y": 2784,
+          "Type": "Component"
+        },
+        {
+          "Name": "SubText1",
+          "Instance": {
+            "Position": 3,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.MultiSource3.InputPin"
+                }
+              ]
+            },
+            "Length": 19,
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.FormattedText1.OutputPin"
+              }
+            },
+            "+": "TArduinoSubText"
+          },
+          "X": 2352,
+          "Y": 3136,
+          "Type": "Component"
+        },
+        {
+          "Name": "Start1",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.HTTPClient1.Requests._Item0.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.ClockInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.TextValue2.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoStart"
+          },
+          "X": 256,
+          "Y": 3152,
+          "Type": "Component"
+        },
+        {
+          "Name": "Delay1",
+          "Instance": {
+            "Interval": 1500000,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start1.OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.IntervalOutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.CharToText1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDelay"
+          },
+          "X": 1056,
+          "Y": 2992,
+          "Type": "Component"
+        },
+        {
+          "Name": "Sequence1",
+          "Instance": {
+            "Repeat": true,
+            "StartInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Start1.OutputPin"
+                }
+              ]
+            },
+            "Elements": {
+              "*": [
+                {
+                  "Delay": 5000,
+                  "Name": "Period1",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.TextValue2.ClockInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Delay": 5000,
+                  "Name": "Period2",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.TextValue1.ClockInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Delay": 5000,
+                  "Name": "Period3",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.TextValue4.ClockInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSequenceClockElement"
+                },
+                {
+                  "Delay": 5000,
+                  "Name": "Period4",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.TextValue3.ClockInputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoSequenceClockElement"
+                }
+              ]
+            },
+            "IntervalOutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Delay1.StartInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.HTTPClient1.Requests._Item0.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoSequence"
+          },
+          "X": 464,
+          "Y": 3184,
+          "Type": "Component"
+        },
+        {
+          "Name": "TextValue2",
+          "Instance": {
+            "+": "TArduinoTextValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.Elements._Item0.OutputPin",
+                  "Name": "__OpenWireRootUnit__.Sequence1.Elements.Period1 (5000 mS).OutputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.Start1.OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.HTTPClient1.Requests.*._0.URLInputPin",
+                  "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.URLInputPin"
+                }
+              ]
+            },
+            "Value": "\/data\/2.5\/weather?lat=-26.917402&lon=-49.151366&appid=0f06de16cac8139708f7574575e9023a&units=metric"
+          },
+          "X": 768,
+          "Y": 3200,
+          "Type": "Component"
+        },
+        {
+          "Name": "TextValue1",
+          "Instance": {
+            "+": "TArduinoTextValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.Elements._Item1.OutputPin",
+                  "Name": "__OpenWireRootUnit__.Sequence1.Elements.Period2 (5000 mS).OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.HTTPClient1.Requests.*._0.URLInputPin",
+                  "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.URLInputPin"
+                }
+              ]
+            },
+            "Value": "\/data\/2.5\/weather?lat=19.426679&lon=-99.134158&appid=41c74fae910d98242fb04828908998e4&units=metric"
+          },
+          "X": 768,
+          "Y": 3248,
+          "Type": "Component"
+        },
+        {
+          "Name": "TextValue3",
+          "Instance": {
+            "+": "TArduinoTextValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.Elements._Item3.OutputPin",
+                  "Name": "__OpenWireRootUnit__.Sequence1.Elements.Period4 (5000 mS).OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.HTTPClient1.Requests.*._0.URLInputPin",
+                  "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.URLInputPin"
+                }
+              ]
+            },
+            "Value": "\/data\/2.5\/weather?lat=51.165817&lon=71.424946&appid=41c74fae910d98242fb04828908998e4&units=metric"
+          },
+          "X": 768,
+          "Y": 3344,
+          "Type": "Component"
+        },
+        {
+          "Name": "TextValue4",
+          "Instance": {
+            "+": "TArduinoTextValue",
+            "ClockInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.Sequence1.Elements._Item2.OutputPin",
+                  "Name": "__OpenWireRootUnit__.Sequence1.Elements.Period3 (5000 mS).OutputPin"
+                }
+              ]
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.HTTPClient1.Requests.*._0.URLInputPin",
+                  "Name": "__OpenWireRootUnit__.HTTPClient1.Requests.GET1.URLInputPin"
+                }
+              ]
+            },
+            "Value": "\/data\/2.5\/weather?lat=-8.819456&lon=13.228263&appid=41c74fae910d98242fb04828908998e4&units=metric"
+          },
+          "X": 768,
+          "Y": 3296,
+          "Type": "Component"
+        },
+        {
+          "Name": "ContainsText1",
+          "Instance": {
+            "Text": "clear",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ToLowerCase2.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge1.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoContainsText"
+          },
+          "X": 3040,
+          "Y": 2976,
+          "Type": "Component"
+        },
+        {
+          "Name": "ContainsText2",
+          "Instance": {
+            "Text": "clouds",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ToLowerCase1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge9.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoContainsText"
+          },
+          "X": 3040,
+          "Y": 3024,
+          "Type": "Component"
+        },
+        {
+          "Name": "ContainsText6",
+          "Instance": {
+            "Text": "rain",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ToLowerCase3.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge5.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoContainsText"
+          },
+          "X": 3040,
+          "Y": 3136,
+          "Type": "Component"
+        },
+        {
+          "Name": "ContainsText7",
+          "Instance": {
+            "Text": "mist",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge7.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoContainsText"
+          },
+          "X": 3024,
+          "Y": 3280,
+          "Type": "Component"
+        },
+        {
+          "Name": "ContainsText8",
+          "Instance": {
+            "Text": "snow",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge6.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoContainsText"
+          },
+          "X": 3024,
+          "Y": 3232,
+          "Type": "Component"
+        },
+        {
+          "Name": "ContainsText9",
+          "Instance": {
+            "Text": "thunderstorm",
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DetectEdge8.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoContainsText"
+          },
+          "X": 3040,
+          "Y": 3184,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ContainsText1.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item4.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Draw Bitmap1.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 3200,
+          "Y": 2976,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge5",
+          "Instance": {
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item6.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Draw Bitmap6.ClockInputPin"
+                }
+              ]
+            },
+            "OnAnyChange": true,
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ContainsText6.OutputPin"
+              }
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 3200,
+          "Y": 3136,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge6",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ContainsText8.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item8.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Draw Bitmap8.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 3184,
+          "Y": 3232,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge7",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ContainsText7.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item9.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Draw Bitmap9.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 3216,
+          "Y": 3280,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge8",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ContainsText9.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item7.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Draw Bitmap7.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 3200,
+          "Y": 3184,
+          "Type": "Component"
+        },
+        {
+          "Name": "DetectEdge9",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.ContainsText2.OutputPin"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.DisplayOLED1.Elements._Item5.ClockInputPin",
+                  "Name": "__OpenWireRootUnit__.DisplayOLED1.Elements.Draw Bitmap2.ClockInputPin"
+                }
+              ]
+            },
+            "+": "TArduinoDetectEdge"
+          },
+          "X": 3200,
+          "Y": 3024,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToLowerCase1",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ContainsText2.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoTextToLowerCase"
+          },
+          "X": 2864,
+          "Y": 3024,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToLowerCase2",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ContainsText1.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoTextToLowerCase"
+          },
+          "X": 2896,
+          "Y": 2976,
+          "Type": "Component"
+        },
+        {
+          "Name": "ToLowerCase3",
+          "Instance": {
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.MultiSource6.OutputPins._Pin0",
+                "Name": "__OpenWireRootUnit__.MultiSource6.OutputPins.Pin [0]"
+              }
+            },
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.ContainsText6.InputPin"
+                }
+              ]
+            },
+            "+": "TArduinoTextToLowerCase"
+          },
+          "X": 2832,
+          "Y": 3120,
+          "Type": "Component"
+        }
+      ],
+      "Name": "__OpenWireRootUnit__",
+      "Type": "Diagram",
+      "Selection": [
+        "DetectEdge1"
+      ]
+    }
+  ],
+  "Version": "2",
+  "Content": "OpenWire Diagram",
+  "Product": "Visuino Pro - Visual Arduino Programming"
+}

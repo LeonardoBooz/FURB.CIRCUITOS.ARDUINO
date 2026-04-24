@@ -1,0 +1,250 @@
+{
+  "Config": {
+    "Build": {
+      "Board": "STMicroelectronics:stm32:GenWL:pnum=GENERIC_WL55JCIX,xserial=generic,opt=osstd,dbg=none,rtlib=nano,upload_method=swdMethod"
+    }
+  },
+  "Units": [
+    {
+      "*": [
+        {
+          "Name": "Arduino",
+          "Instance": {
+            "Digital": {
+              "*": [
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSerial0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalInterruptChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMInterruptChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMChannel"
+                },
+                {
+                  "+": "TArduinoBasicDigitalPWMSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoAdditionalDigitalSPI0Channel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalChannel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalI2C0Channel"
+                },
+                {
+                  "+": "TArduinoCombinedAnalogDigitalI2C0Channel"
+                }
+              ]
+            },
+            "Modules": {
+              "*": [
+                {
+                  "+": "TArduinoEEPROMModule"
+                },
+                {
+                  "+": "TArduinoWatchdogTimerModule"
+                },
+                {
+                  "+": "TArduinoProcessor328Module"
+                }
+              ]
+            },
+            "Serial": {
+              "*": [
+                {
+                  "Speed": 115200,
+                  "InputPin": {
+                    "SourcePins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.RadioLib.Outputs._Item0.OutputPin",
+                        "Name": "__OpenWireRootUnit__.RadioLib.Outputs.Received.OutputPin"
+                      }
+                    ]
+                  },
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.CharToTextMaster.InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoBreakHardwareSerial0"
+                }
+              ]
+            },
+            "I2CChannels": {
+              "*": [
+                {
+                  "+": "TArduinoI2C"
+                }
+              ]
+            },
+            "SPIChannels": {
+              "*": [
+                {
+                  "+": "TArduinoSPI"
+                }
+              ]
+            },
+            "BoardType": "Arduino Uno R3",
+            "+": "TArduinoBoard"
+          },
+          "X": 464,
+          "Y": 256,
+          "Type": "Component"
+        },
+        {
+          "Name": "Uart1",
+          "Instance": {
+            "GlobalDeclarations": "HardwareSerial Serial1(USART1);",
+            "+": "TArduinoCustomCode"
+          },
+          "X": 256,
+          "Y": 576,
+          "Type": "Component"
+        },
+        {
+          "Name": "CharToTextMaster",
+          "Instance": {
+            "MaxLength": 1024,
+            "OutputPin": {
+              "SinkPins": [
+                {
+                  "ID": "__OpenWireRootUnit__.CharToTextMaster.ClearInputPin"
+                },
+                {
+                  "ID": "__OpenWireRootUnit__.RadioLib.Inputs._Item0.InputPin",
+                  "Name": "__OpenWireRootUnit__.RadioLib.Inputs.DataToTransmit.InputPin"
+                }
+              ]
+            },
+            "InputPin": {
+              "SourcePin": {
+                "ID": "__OpenWireRootUnit__.Arduino.Serial._Item0.OutputPin",
+                "Name": "__OpenWireRootUnit__.Arduino.Serial.Item[ 0 ] (115200).OutputPin"
+              }
+            },
+            "ClearInputPin": {
+              "SourcePins": [
+                {
+                  "ID": "__OpenWireRootUnit__.CharToTextMaster.OutputPin"
+                }
+              ]
+            },
+            "+": "TArduinoCharToText"
+          },
+          "X": 720,
+          "Y": 576,
+          "Type": "Component"
+        },
+        {
+          "Name": "RadioLib",
+          "Instance": {
+            "OnInit": " \/\/ the downlink channel to be used.\r\n float Channel;\r\n\r\n \/\/get Channel from ESP32\r\n  \/\/ 0 = CHANNEL 0\r\n  \/\/ 1 = CHANNEL 1\r\n  \/\/ 2 = CHANNEL 2\r\n  \/\/ 3 = CHANNEL 3\r\n\r\n  pinMode(PB6, INPUT); \/\/MISO ON LOM204, SDA I2C ESP32\r\n  pinMode(PB7, INPUT); \/\/MOSI ON LOM204, SCL I2C ESP32\r\n\r\n  \/\/2,0 second to ESP32 put the Channel values on GPIO\r\n  delay(2000);\r\n\r\n  \/\/00\r\n  if((digitalRead(PB6)==0) && (digitalRead(PB7)==0))\r\n\t\tChannel = 921.8; \r\n  \/\/01\r\n  if((digitalRead(PB6)==1) && (digitalRead(PB7)==0))\r\n\t\tChannel = 923.4;\r\n  \/\/10\r\n  if((digitalRead(PB6)==0) && (digitalRead(PB7)==1))\r\n\t\tChannel = 925.0;\r\n  \/\/11\r\n  if((digitalRead(PB6)==1) && (digitalRead(PB7)==1))\r\n\t\tChannel = 926.6;\r\n\r\n  \/\/ set RF switch control configuration\r\n  \/\/ this has to be done prior to calling begin()\r\n  radio.setRfSwitchTable(rfswitch_pins, rfswitch_table);\r\n\r\n  \/\/ initialize STM32WL with default settings, except frequency\r\n  \/\/CustomCode Output Status\r\n  StatusTransmit(F(\"[STM32WL] Initializing ... \"));\r\n  \/\/Serial.print(F(\"[STM32WL] Initializing ... \"));\r\n  \/\/https:\/\/meshtastic.org\/docs\/overview\/radio-settings\r\n  \/\/ carrier frequency:           915.0 MHz\r\n  \/\/ bandwidth:                   500.0 kHz\r\n  \/\/ spreading factor:            6\r\n  \/\/ coding rate:                 5\r\n  \/\/ sync word:                   0x34 (public network\/LoRaWAN)\r\n  \/\/ output power:                2 dBm\r\n  \/\/ preamble length:             20 symbols\r\n  \/\/ https:\/\/github.com\/jgromes\/RadioLib\/blob\/master\/examples\/SX126x\/SX126x_Settings\/SX126x_Settings.ino#L70\r\n  int state = radio.begin(Channel, 125.0, 10, 5, 0x34, 22, 20);\r\n  if (state == RADIOLIB_ERR_NONE) {\r\n    \/\/CustomCode Output Status\r\n    StatusTransmit(F(\"success!\"));\r\n    \/\/Serial.println(F(\"success!\"));\r\n  } else {\r\n    \/\/CustomCode Output Status\r\n    StatusTransmit(F(\"failed, code \"));\r\n    \/\/Serial.print(F(\"failed, code \"));\r\n    \/\/CustomCode Output Code\r\n    CodeTransmit(state);\r\n    \/\/Serial.println(state);\r\n    while (true);\r\n  }\r\n\r\n  \/\/ set appropriate TCXO voltage for Nucleo WL55JC1\r\n  state = radio.setTCXO(1.7);\r\n  if (state == RADIOLIB_ERR_NONE) {\r\n    \/\/CustomCode Output Status\r\n    StatusTransmit(F(\"success!\"));\r\n    \/\/Serial.println(F(\"success!\"));\r\n  } else {\r\n    \/\/CustomCode Output Code\r\n    StatusTransmit(F(\"failed, code \"));\r\n    \/\/CustomCode Output Code\r\n    CodeTransmit(state);\r\n    \/\/Serial.println(state);\r\n    while (true);\r\n  }\r\n\r\n  \/\/ set the function that will be called\r\n  \/\/ when new packet is received\r\n  radio.setDio1Action(setFlag);\r\n\r\n    \/\/ start listening for LoRa packets on this node\r\n    \/\/CustomCode Output Status\r\n    StatusTransmit(F(\"[SX1262] Starting to listen ... \"));\r\n    \/\/Serial.print(F(\"[SX1262] Starting to listen ... \"));\r\n    state = radio.startReceive();\r\n    if (state == RADIOLIB_ERR_NONE) {\r\n      \/\/CustomCode Output Status\r\n      StatusTransmit(F(\"success!\"));\r\n      \/\/Serial.println(F(\"success!\"));\r\n    } else {\r\n     \/\/CustomCode Output Code\r\n      StatusTransmit(F(\"failed, code \"));\r\n      \/\/Serial.print(F(\"failed, code \"));\r\n      \/\/CustomCode Output Code\r\n      CodeTransmit(state);\r\n      \/\/Serial.println(state);\r\n      while (true);\r\n    }\r\n\r\n  \/\/wdt\r\n  IWatchdog.begin(4000000);\r\n  \/\/Interval send Payload\r\n  time_p = millis() + 3000;",
+            "Inputs": {
+              "*": [
+                {
+                  "Name": "DataToTransmit",
+                  "OnData": "      \/\/ send another one\r\n      \/\/Serial.println(F(\"[SX1262] Sending another packet ... \"));\r\n      \/\/Serial.println(AValue);\r\n      Payload = AValue;",
+                  "InputPin": {
+                    "SourcePin": {
+                      "ID": "__OpenWireRootUnit__.CharToTextMaster.OutputPin"
+                    }
+                  },
+                  "+": "TArduinoCustomCodeInputTextElement"
+                }
+              ]
+            },
+            "Includes": "#include <IWatchdog.h>\r\n\/*\r\n   RadioLib STM32WLx Receive with Interrupts Example\r\n\r\n   This example listens for LoRa transmissions and tries to\r\n   receive them. Once a packet is received, an interrupt is\r\n   triggered. To successfully receive data, the following\r\n   settings have to be the same on both transmitter\r\n   and receiver:\r\n    - carrier frequency\r\n    - bandwidth\r\n    - spreading factor\r\n    - coding rate\r\n    - sync word\r\n   \r\n   This example assumes Nucleo WL55JC1 is used. For other Nucleo boards\r\n   or standalone STM32WL, some configuration such as TCXO voltage and\r\n   RF switch control may have to be adjusted.\r\n\r\n   For default module settings, see the wiki page\r\n   https:\/\/github.com\/jgromes\/RadioLib\/wiki\/Default-configuration#sx126x---lora-modem\r\n\r\n   For full API reference, see the GitHub Pages\r\n   https:\/\/jgromes.github.io\/RadioLib\/\r\n*\/\r\n\r\n\/\/ include the library\r\n#include <RadioLib.h>",
+            "GlobalDeclarations": "\/\/Send Payload Interval\r\nunsigned long time_p;\r\n\r\n\/\/Payload\r\nString Payload;\r\n\r\n\/\/ no need to configure pins, signals are routed to the radio internally\r\nSTM32WLx radio = new STM32WLx_Module();\r\n\r\n\/\/ set RF switch configuration for Nucleo WL55JC1\r\n\/\/ NOTE: other boards may be different!\r\nstatic const uint32_t rfswitch_pins[] =\r\n                         {PB12,  PC13,  PC5};\r\nstatic const Module::RfSwitchMode_t rfswitch_table[] = {\r\n  {STM32WLx::MODE_IDLE,  {LOW,  LOW,  LOW}},\r\n  {STM32WLx::MODE_RX,    {HIGH, LOW, LOW}},\r\n  {STM32WLx::MODE_TX_LP, {HIGH, HIGH, HIGH}},\r\n  {STM32WLx::MODE_TX_HP, {HIGH, HIGH,  HIGH}},\r\n  END_OF_MODE_TABLE,\r\n};\r\n\r\n\/\/ save transmission states between loops\r\nint transmissionState = RADIOLIB_ERR_NONE;\r\n\r\n\/\/ flag to indicate transmission or reception state\r\nbool transmitFlag = false;\r\n\r\n\/\/ flag to indicate that a packet was sent or received\r\nvolatile bool operationDone = false;\r\n\r\n\/\/ this function is called when a complete packet\r\n\/\/ is transmitted or received by the module\r\n\/\/ IMPORTANT: this function MUST be 'void' type\r\n\/\/            and MUST NOT have any arguments!\r\nvoid setFlag(void) {\r\n  \/\/ we sent or received a packet, set the flag\r\n  operationDone = true;\r\n}",
+            "GlobalImplementations": "void ReceivedPackage(String Txt)\r\n{\r\n\tDeclarations::Instances::RadioLib.Received.Send(Txt);\r\n}\r\n\r\nvoid SendSNR(double Value)\r\n{\r\n\tDeclarations::Instances::RadioLib.SNR.Send(Value);\r\n}\r\n\r\nvoid SendRSSI(double Value)\r\n{\r\n\tDeclarations::Instances::RadioLib.RSSI.Send(Value);\r\n}\r\n\r\nvoid StatusTransmit(String Txt)\r\n{\r\n\tDeclarations::Instances::RadioLib.Status.Send(Txt);\r\n}\r\n\r\nvoid CodeTransmit(byte Value)\r\n{\r\n\tDeclarations::Instances::RadioLib.Code.Send(Value);\r\n}\r\n\r\nvoid SendingData(bool Value)\r\n{\r\n\tDeclarations::Instances::RadioLib.Sending.Send(Value);\r\n}",
+            "Outputs": {
+              "*": [
+                {
+                  "Name": "Received",
+                  "OutputPin": {
+                    "SinkPins": [
+                      {
+                        "ID": "__OpenWireRootUnit__.Arduino.Serial._Item0.InputPin",
+                        "Name": "__OpenWireRootUnit__.Arduino.Serial.Item[ 0 ] (115200).InputPin"
+                      }
+                    ]
+                  },
+                  "+": "TArduinoCustomCodeOutputTextElement"
+                },
+                {
+                  "Name": "RSSI",
+                  "+": "TArduinoCustomCodeOutputAnalogElement"
+                },
+                {
+                  "Name": "SNR",
+                  "+": "TArduinoCustomCodeOutputAnalogElement"
+                },
+                {
+                  "Name": "Status",
+                  "+": "TArduinoCustomCodeOutputTextElement"
+                },
+                {
+                  "Name": "Code",
+                  "+": "TArduinoCustomCodeOutputUnsignedElement"
+                },
+                {
+                  "Name": "Sending",
+                  "+": "TArduinoCustomCodeOutputDigitalElement"
+                }
+              ]
+            },
+            "OnExecute": "\/\/ check if the previous operation finished\r\n  if(operationDone) {\r\n    \/\/ reset flag\r\n    operationDone = false;\r\n\r\n    if(transmitFlag) {\r\n      \/\/ the previous operation was transmission, listen for response\r\n      \/\/ print the result\r\n      if (transmissionState == RADIOLIB_ERR_NONE) {\r\n        \/\/ packet was successfully sent\r\n        \/\/Serial.println(F(\"transmission finished!\"));\r\n\t\/\/CustomCode Output Status\r\n\tStatusTransmit(F(\"transmission finished!\"));\r\n\r\n      } else {\r\n        Serial.print(F(\"failed, code \"));\r\n\t\/\/CustomCode Output Status\r\n\tStatusTransmit(F(\"transmission finished!\"));\r\n\t\/\/CustomCode Output Code\r\n\tCodeTransmit(transmissionState);\t\r\n        \/\/Serial.println(transmissionState);\r\n      }\r\n\r\n      \/\/ listen for response\r\n      radio.startReceive();\r\n      transmitFlag = false;\r\n      SendingData(transmitFlag);\r\n\r\n    } else {\r\n      \/\/ the previous operation was reception\r\n      \/\/ print data and send another packet\r\n      String str;\r\n\r\n      int state = radio.readData(str);\r\n\r\n      if (state == RADIOLIB_ERR_NONE) {\r\n\r\n\tif(str.indexOf(\"\\\"RSSI\\\":0\") >= 0)\r\n\t    str.replace(\"0\",  String(radio.getRSSI(), 1));\r\n\r\n\tif(str.indexOf(\"\\\"SNR\\\":0\") >= 0)\r\n\t    str.replace(\"0\",  String(radio.getSNR(), 1));\r\n\r\n\t\/\/ packet was successfully received\r\n        \/\/Serial.println(F(\"[LSM110A] Received packet!\"));\r\n\r\n        \/\/ print data of the packet\r\n        \/\/Serial.print(F(\"[LSM110A] Data:\\t\\t\"));\r\n        \/\/Serial.println(str);\r\n\r\n\t\/\/RadioLib CustomCode OUTPUT\r\n\tReceivedPackage(str);\r\n\r\n        \/\/ print RSSI (Received Signal Strength Indicator)\r\n        \/\/Serial.print(F(\"[LSM110A] RSSI:\\t\\t\"));\r\n        \/\/Serial.print(radio.getRSSI());\r\n        \/\/Serial.println(F(\" dBm\"));\r\n\r\n\t\/\/RadioLib CustomCode OUTPUT\r\n\tSendRSSI(radio.getRSSI());\r\n\r\n        \/\/ print SNR (Signal-to-Noise Ratio)\r\n        \/\/Serial.print(F(\"[LSM110A] SNR:\\t\\t\"));\r\n        \/\/Serial.print(radio.getSNR());\r\n        \/\/Serial.println(F(\" dB\"));\r\n\r\n\t\/\/RadioLib CustomCode OUTPUT\r\n\tSendSNR(radio.getSNR());\r\n\t\r\n\t\/\/ force listen \r\n        radio.startReceive();\r\n        transmitFlag = false;\r\n\tSendingData(transmitFlag);\r\n      }\r\n    }  \r\n  }\r\n\r\n  \/\/Verify is there is payload to transmite each 2 seconds\r\n  if(millis() >= time_p)\r\n  {\r\n    if(!(Payload==\"\"))\r\n      {\r\n         transmissionState = radio.startTransmit(Payload);\r\n         transmitFlag = true;\r\n\t SendingData(transmitFlag);\r\n         Payload=\"\";\r\n    }\r\n    time_p = millis() + 3000;\r\n   }\r\n  \/\/WDT WAKE UP\r\n  IWatchdog.reload();",
+            "+": "TArduinoCustomCode"
+          },
+          "X": 944,
+          "Y": 512,
+          "Type": "Component"
+        }
+      ],
+      "Name": "__OpenWireRootUnit__",
+      "Type": "Diagram"
+    }
+  ],
+  "Version": "2",
+  "Content": "OpenWire Diagram",
+  "Product": "Visuino Pro - Visual Arduino Programming"
+}
